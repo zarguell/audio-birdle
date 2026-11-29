@@ -24,6 +24,37 @@ const PLACEHOLDER_ORIGIN = "https://activity.invalid";
  */
 let activityContext = null;
 let boardMessageId = null;
+/** @type {Promise<unknown> | null} */
+let boardSessionPromise = null;
+/** @type {string | null} */
+let boardError = null;
+/** Platform facts for a failed launch. A phone cannot open a console, so the
+ * stage and client version are surfaced in the on-screen notice instead. */
+const activityDiagnostics = { stage: null, platform: null, mobileAppVersion: null };
+
+/**
+ * Why the last board call did nothing, as a short code, or `null` when the
+ * player is on the web. Set for every reason a board message is not posted or
+ * updated; the game page turns it into a user-visible notice. Without this the
+ * Activity failed closed and silent: a finished puzzle with no card looked
+ * identical to a card that posted.
+ */
+export function getBoardError() {
+  return boardError;
+}
+
+/**
+ * Human-readable platform context for the last handshake attempt. Empty on
+ * the web. Kept short: it is shown to the player only when a board call failed.
+ */
+export function getActivityDiagnostics() {
+  const { stage, platform, mobileAppVersion } = activityDiagnostics;
+  const parts = [];
+  if (stage) parts.push(stage);
+  if (platform) parts.push(platform);
+  if (mobileAppVersion) parts.push(`app ${mobileAppVersion}`);
+  return parts.join(" · ");
+}
 
 function normalizeLocation(locationLike) {
   if (typeof locationLike === "string") {
@@ -96,8 +127,12 @@ async function exchangeCode(code, redirectUri, fetchImpl) {
 }
 
 let activityReady = null;
+/** The un-raced handshake, so a slow Activity can still finish after the UI
+ * stops waiting for it. Board calls await this before giving up. */
+let activityBootstrap = null;
 let activityTimedOut = false;
 const ACTIVITY_READY_TIMEOUT_MS = 8000;
+const ACTIVITY_BOARD_WAIT_MS = 20000;
 
 const AUTH_CACHE_KEY = "audio-birdle-activity-auth";
 const AUTH_CACHE_TTL_MS = 60 * 60 * 1000;
@@ -167,6 +202,11 @@ export function authorizeRequest(clientId) {
 
 async function bootstrapActivity(options) {
   const fetchImpl = options?.fetchImpl ?? globalThis.fetch;
+  // The stage is carried into the failure notice and the log line. On mobile a
+  // launch used to fail with no visible trace: `ready()` never resolved, so
+  // authorize never ran and no request reached the Worker to observe.
+  let stage = "client_id";
+  activityDiagnostics.stage = stage;
 
   try {
     const clientId = clientIdFromDocument();
@@ -174,10 +214,20 @@ async function bootstrapActivity(options) {
       throw new Error("Missing discord-client-id meta tag");
     }
 
+    stage = "sdk_load";
+    activityDiagnostics.stage = stage;
     const { DiscordSDK } = await import(SDK_URL);
     const sdk = new DiscordSDK(clientId);
+    activityDiagnostics.platform = typeof sdk.platform === "string" ? sdk.platform : null;
+    activityDiagnostics.mobileAppVersion =
+      typeof sdk.mobileAppVersion === "string" ? sdk.mobileAppVersion : null;
+
+    stage = "ready";
+    activityDiagnostics.stage = stage;
     await sdk.ready();
 
+    stage = "authorize";
+    activityDiagnostics.stage = stage;
     const authorizeResult = await sdk.commands.authorize(
       authorizeRequest(clientId),
     );
@@ -203,9 +253,12 @@ async function bootstrapActivity(options) {
       throw new Error("Discord authentication returned no user");
     }
 
-    if (activityTimedOut) {
-      return null;
-    }
+    // A slow handshake is not a failed one. The page gave up waiting after
+    // ACTIVITY_READY_TIMEOUT_MS so the game could render, but mobile clients
+    // routinely take longer than that through the SDK's postMessage round
+    // trips. Adopt the context and cache it: this page keeps playing and the
+    // next page starts authenticated. Discarding it here is what made a phone
+    // finish the daily puzzle with no board card and no error.
     document.documentElement.classList.add("is-activity");
     setStorageNamespace(`discord-${user.id}`);
     activityContext = {
@@ -214,17 +267,29 @@ async function bootstrapActivity(options) {
       guildId: typeof sdk.guildId === "string" ? sdk.guildId : null,
       channelId: typeof sdk.channelId === "string" ? sdk.channelId : null,
     };
+    activityDiagnostics.stage = null;
     console.info("activity: ready", {
       guild: Boolean(activityContext.guildId),
       channel: Boolean(activityContext.channelId),
+      late: activityTimedOut,
+      platform: activityDiagnostics.platform,
+      mobileAppVersion: activityDiagnostics.mobileAppVersion,
     });
+    boardError = null;
     writeActivityCache(activityContext);
     return { user };
   } catch (error) {
-    console.warn("Discord Activity initialisation failed:", error);
+    activityDiagnostics.stage = stage;
+    console.warn("Discord Activity initialisation failed:", {
+      stage,
+      platform: activityDiagnostics.platform,
+      mobileAppVersion: activityDiagnostics.mobileAppVersion,
+      message: error?.message ?? String(error),
+    });
     // The proxy origin still shares this storage. If the handshake failed the
     // user is not authenticated, so never read or write the web game keys.
     setStorageNamespace("activity-unauthenticated");
+    boardError = boardError ?? `handshake_failed:${stage}`;
     return null;
   }
 }
@@ -236,6 +301,7 @@ function withTimeout(promise, ms) {
       activityTimedOut = true;
       console.warn("Discord Activity handshake timed out");
       setStorageNamespace("activity-unauthenticated");
+      boardError = boardError ?? "handshake_timeout";
       resolve(null);
     }, ms);
   });
@@ -252,16 +318,17 @@ export function initActivity(options = {}) {
   }
   if (activityReady === null) {
     const cached = readActivityCache();
-    if (cached) {
+    // A cached context without a guild/channel cannot post a board, and
+    // reusing it skips the handshake that would supply them. Fall through to
+    // the SDK so a launch that does have a channel recovers on the next page.
+    if (cached && hasChannelContext(cached)) {
       activityContext = cached;
       setStorageNamespace(`discord-${cached.user.id}`);
       document?.documentElement?.classList.add("is-activity");
       activityReady = Promise.resolve(cached);
     } else {
-      activityReady = withTimeout(
-        bootstrapActivity(options),
-        ACTIVITY_READY_TIMEOUT_MS,
-      );
+      activityBootstrap = bootstrapActivity(options);
+      activityReady = withTimeout(activityBootstrap, ACTIVITY_READY_TIMEOUT_MS);
     }
   }
   return activityReady;
@@ -285,6 +352,25 @@ export function whenActivityReady() {
  */
 export function getActivityContext() {
   return activityContext;
+}
+
+/**
+ * A board can only be opened or updated when the Activity knows which guild
+ * and channel it is running in. Discord supplies both as iframe query params;
+ * a cached auth context can carry `null` for either (for example a launch from
+ * a surface without a channel), and treating that as a usable context silently
+ * disabled every board call: the player finished the puzzle and nothing was
+ * posted, with no request leaving the browser.
+ *
+ * @param {{ guildId?: unknown, channelId?: unknown } | null | undefined} context
+ */
+export function hasChannelContext(context) {
+  return (
+    typeof context?.guildId === "string" &&
+    context.guildId.length > 0 &&
+    typeof context?.channelId === "string" &&
+    context.channelId.length > 0
+  );
 }
 
 export function buildSessionBody({ guildId, channelId, date, mode, region }) {
@@ -332,13 +418,57 @@ function postJson(url, body, accessToken) {
  * Tell the Worker to open (or reuse) the public board for this daily game.
  * A no-op on the web and before Discord supplies a guild and channel.
  * Resolves the server payload on success and `null` otherwise; never throws.
+ *
+ * Single-flight: the game page starts this without awaiting it, and the first
+ * guess can land before the response. `postBoardResult` joins the same promise
+ * instead of reading a still-empty `boardMessageId` and returning null.
  */
-export async function startBoardSession({ date, mode, region } = {}) {
-  const context = activityContext;
-  if (!context?.guildId || !context?.channelId) {
+export function startBoardSession({ date, mode, region } = {}) {
+  if (boardSessionPromise === null) {
+    // A failed attempt must not be memoized: one flaky request would disable
+    // board posting for the rest of the page's life.
+    boardSessionPromise = beginBoardSession({ date, mode, region }).then(
+      (payload) => {
+        if (!payload) {
+          boardSessionPromise = null;
+        }
+        return payload;
+      },
+    );
+  }
+  return boardSessionPromise;
+}
+
+async function beginBoardSession({ date, mode, region }) {
+  const context = await settleActivityContext();
+  if (!hasChannelContext(context)) {
+    boardError = boardError ?? (isActivity() ? "no_channel" : null);
     return null;
   }
+  return openBoardSession(context, { date, mode, region });
+}
 
+/**
+ * The Activity context, waiting out a handshake the page stopped waiting for.
+ * The 8 s UI timeout exists so the game can render; it must not also decide
+ * that a slow phone never authenticated.
+ */
+async function settleActivityContext() {
+  if (hasChannelContext(activityContext)) {
+    return activityContext;
+  }
+  if (activityBootstrap === null) {
+    return activityContext;
+  }
+  try {
+    await withTimeout(activityBootstrap, ACTIVITY_BOARD_WAIT_MS);
+  } catch {
+    // A failed handshake is already recorded by bootstrapActivity.
+  }
+  return activityContext;
+}
+
+async function openBoardSession(context, { date, mode, region }) {
   try {
     const response = await postJson(
       SESSION_URL,
@@ -357,10 +487,14 @@ export async function startBoardSession({ date, mode, region } = {}) {
     const payload = await response.json();
     if (typeof payload?.messageId === "string" && payload.messageId) {
       boardMessageId = payload.messageId;
+      boardError = null;
+    } else {
+      boardError = "no_board";
     }
     return payload;
   } catch (error) {
     console.warn("Discord board session failed:", error);
+    boardError = "session_failed";
     return null;
   }
 }
@@ -371,8 +505,17 @@ export async function startBoardSession({ date, mode, region } = {}) {
  * throws. Only the grid inputs are sent: no text input, no bird ids.
  */
 export async function postBoardResult(game) {
-  const context = activityContext;
-  if (!context?.guildId || !context?.channelId || !boardMessageId) {
+  if (boardSessionPromise !== null) {
+    await boardSessionPromise;
+  }
+
+  const context = await settleActivityContext();
+  if (!hasChannelContext(context)) {
+    boardError = boardError ?? "no_channel";
+    return null;
+  }
+  if (!boardMessageId) {
+    boardError = boardError ?? "no_board";
     return null;
   }
 
@@ -388,9 +531,11 @@ export async function postBoardResult(game) {
     if (!response || response.ok === false) {
       throw new Error(`Result request failed with status ${response?.status ?? "unknown"}`);
     }
+    boardError = null;
     return await response.json();
   } catch (error) {
     console.warn("Discord board result failed:", error);
+    boardError = "result_failed";
     return null;
   }
 }

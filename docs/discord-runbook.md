@@ -195,8 +195,10 @@ Worker secret (`/api/token`). The `authorize` scope includes `identify` and
 ## Troubleshooting the daily summary
 
 The cron reports the **previous day** in `America/New_York`, one message per
-opted-in channel. A summary is skipped when that channel has no results for the
-reported date.
+opted-in channel. The recap lists every player's score, the group streak, the
+per-region leaderboard, and carries the same **Play now!** button as a board
+card, so the reminder is one click from today's puzzle. A summary is skipped
+when that channel has no results for the reported date.
 
 - Confirm the opt-in: `SELECT * FROM channels;`
 - Compare the result's channel: `SELECT channel_id, date FROM results;`
@@ -204,6 +206,19 @@ reported date.
   the handler logs `cron: report`, then `cron: posted` or `cron: skip`.
 - The dashboard's Cron Triggers section also offers **Run now** for a manual
   invocation (it still reports the previous day).
+- Read the Worker's recent invocations without tailing (works for a past run,
+  unlike `wrangler tail`):
+
+  ```bash
+  cf o11y telemetry query --view events --query-id ab-logs \
+    --timeframe-from <epoch-ms> --timeframe-to <epoch-ms> \
+    --parameters-datasets cloudflare-workers \
+    --parameters-filters '[{"key":"$metadata.service","type":"string","operation":"eq","value":"audio-birdle"}]'
+  ```
+
+  Zone-level request data (method, path, status, user agent) is available from
+  the GraphQL `httpRequestsAdaptiveGroups` dataset; it shows whether a client
+  ever reached `/api/token`, `/api/session`, or `/api/result`.
 
 ## Verification
 

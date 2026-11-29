@@ -1079,6 +1079,9 @@ async function postChannelSummary({ db, botToken, fetchImpl, channelId, date }) 
         description: sections.join("\n"),
       },
     ],
+    // The recap carries the score lines above and a launch button: yesterday's
+    // result is only useful if today's puzzle is one click away.
+    components: PLAY_BUTTON_COMPONENTS,
     allowed_mentions: { parse: [] },
   });
   console.info("cron: posted", channelId, date, results.length);

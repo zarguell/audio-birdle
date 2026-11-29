@@ -5,6 +5,8 @@ import {
   authorizeRequest,
   buildResultBody,
   buildSessionBody,
+  getBoardError,
+  hasChannelContext,
   isActivity,
   postBoardResult,
   startBoardSession,
@@ -385,4 +387,150 @@ test("authorize asks Discord not to re-prompt for consent", () => {
   assert.equal(request.client_id, "123456789");
   assert.equal(request.response_type, "code");
   assert.deepEqual(request.scope, ["identify", "guilds"]);
+});
+
+test("hasChannelContext requires both signed ids", () => {
+  assert.equal(hasChannelContext({ guildId: "g", channelId: "c" }), true);
+  assert.equal(hasChannelContext({ guildId: "g", channelId: null }), false);
+  assert.equal(hasChannelContext({ guildId: null, channelId: "c" }), false);
+  assert.equal(hasChannelContext({ guildId: "", channelId: "c" }), false);
+  assert.equal(hasChannelContext(null), false);
+});
+
+test("a cached context without a channel is not reused", async () => {
+  // Reusing it would skip the handshake that supplies guild/channel, so every
+  // board call would be skipped for the rest of the tab's life.
+  const store = new Map();
+  const originalSessionStorage = globalThis.sessionStorage;
+  const originalLocation = globalThis.location;
+  const originalDocument = globalThis.document;
+  const originalWarn = console.warn;
+  const originalFetch = globalThis.fetch;
+
+  globalThis.sessionStorage = {
+    getItem: (key) => store.get(key) ?? null,
+    setItem: (key, value) => store.set(key, value),
+    removeItem: (key) => store.delete(key),
+  };
+  Object.defineProperty(globalThis, "location", {
+    configurable: true,
+    value: { href: "https://1234.discordsays.com/" },
+  });
+  Object.defineProperty(globalThis, "document", {
+    configurable: true,
+    value: { querySelector: () => null, documentElement: { classList: { add() {} } } },
+  });
+  console.warn = () => {};
+  globalThis.fetch = () => {
+    throw new Error("network must not be touched");
+  };
+  store.set(
+    "audio-birdle-activity-auth",
+    JSON.stringify({
+      user: { id: "1", username: "birder" },
+      accessToken: "token",
+      guildId: "g",
+      channelId: null,
+      at: Date.now(),
+    }),
+  );
+
+  try {
+    // No client-id meta tag: the fresh handshake fails, and that failure is
+    // what proves the stale cache was not silently accepted.
+    assert.equal(await whenActivityReady(), null);
+    assert.equal(getBoardError(), "handshake_failed:client_id");
+  } finally {
+    globalThis.sessionStorage = originalSessionStorage;
+    Object.defineProperty(globalThis, "location", { configurable: true, value: originalLocation });
+    Object.defineProperty(globalThis, "document", { configurable: true, value: originalDocument });
+    console.warn = originalWarn;
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("a result post waits for the board session it depends on", async () => {
+  // The game page starts the session without awaiting it. If the first guess
+  // lands before the response, the old code read an empty boardMessageId and
+  // returned null: no card, no error.
+  const originalFetch = globalThis.fetch;
+  const originalLocation = globalThis.location;
+  const originalDocument = globalThis.document;
+  const originalSessionStorage = globalThis.sessionStorage;
+  const store = new Map();
+  const postOrder = [];
+  let resolveSession;
+
+  Object.defineProperty(globalThis, "location", {
+    configurable: true,
+    value: { href: "https://1234.discordsays.com/" },
+  });
+  Object.defineProperty(globalThis, "document", {
+    configurable: true,
+    value: {
+      querySelector: () => null,
+      documentElement: { classList: { add() {} } },
+    },
+  });
+  globalThis.sessionStorage = {
+    getItem: (key) => store.get(key) ?? null,
+    setItem: (key, value) => store.set(key, value),
+    removeItem: (key) => store.delete(key),
+  };
+  store.set(
+    "audio-birdle-activity-auth",
+    JSON.stringify({
+      user: { id: "1", username: "birder" },
+      accessToken: "token",
+      guildId: "g",
+      channelId: "c",
+      at: Date.now(),
+    }),
+  );
+  globalThis.fetch = (url) => {
+    postOrder.push(url);
+    if (url === "/api/session") {
+      return new Promise((resolve) => {
+        resolveSession = () =>
+          resolve(new Response(JSON.stringify({ messageId: "m1" }), { status: 200 }));
+      });
+    }
+    return Promise.resolve(new Response(JSON.stringify({ ok: true }), { status: 200 }));
+  };
+
+  try {
+    // A fresh module instance: activity state is per-tab singletons, so the
+    // earlier tests in this file have already fixed the shared one.
+    const mod = await import("../../sitegen/static/js/core/activity.js?ordering");
+    await mod.whenActivityReady();
+    const session = mod.startBoardSession({
+      date: "2026-11-29",
+      mode: "normal",
+      region: "us",
+    });
+    const post = mod.postBoardResult({
+      date: "2026-11-29",
+      mode: "normal",
+      region: "us",
+      won: true,
+      maxGuesses: 4,
+      guesses: [{ correct: true }],
+    });
+
+    // Let the result call reach its await before answering the session.
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    assert.ok(resolveSession, "the session request was issued");
+    assert.deepEqual(postOrder, ["/api/session"]);
+    resolveSession();
+
+    assert.deepEqual(await session, { messageId: "m1" });
+    assert.deepEqual(await post, { ok: true });
+    assert.deepEqual(postOrder, ["/api/session", "/api/result"]);
+    assert.equal(mod.getBoardError(), null);
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.sessionStorage = originalSessionStorage;
+    Object.defineProperty(globalThis, "location", { configurable: true, value: originalLocation });
+    Object.defineProperty(globalThis, "document", { configurable: true, value: originalDocument });
+  }
 });

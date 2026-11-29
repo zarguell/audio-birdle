@@ -111,6 +111,10 @@ npx wrangler secret put DISCORD_BOT_TOKEN   --name audio-birdle
       only static assets.
 - [ ] Apply D1 migrations before the Worker that needs them:
       `npx wrangler d1 migrations apply audio-birdle --remote -y`.
+- [ ] Confirm the `audio-birdle api guard` edge rate-limit rule is active on
+      `sechostlab.com`:
+      `cf rulesets entrypoint get http_ratelimit -z sechostlab.com`
+      (see `docs/discord-runbook.md`).
 
 ## 6. Interactions endpoint
 
@@ -168,6 +172,12 @@ DISCORD_CLIENT_ID=<prod app id> DISCORD_BOT_TOKEN=<bot token> \
   lost on internal navigation; the client caches the authenticated context in
   `sessionStorage` so game pages do not re-handshake. Without the cache the game
   page has no guild/channel and no board is posted.
+- **A phone can miss the board entirely.** If `sdk.ready()` or `authorize`
+  never resolves, no request reaches the Worker and `wrangler tail` shows
+  nothing. The client no longer discards a late handshake at the 8 s UI
+  timeout: board calls wait up to 20 s for it, and a failure shows an on-screen
+  toast naming the stage (`handshake_failed:ready`, `:authorize`, …) plus the
+  reported platform and app version.
 - `authorize` needs `guilds` as well as `identify`; `identify` alone fails
   `authenticate`.
 - External audio and sticker art are blocked by the proxy; the client rewrites

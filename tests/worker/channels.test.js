@@ -288,6 +288,13 @@ test("cron posts one message per channel with every region and mode", async () =
   assert.equal(post.body.embeds[0].title, `Audio-Birdle — ${SUMMARY_DATE}`);
 
   const description = post.body.embeds[0].description;
+  // A recap without a launch button is a dead end: the score is yesterday's.
+  assert.deepEqual(post.body.components, [
+    {
+      type: 1,
+      components: [{ type: 2, style: 1, label: "Play now!", custom_id: "audiobirdle:play" }],
+    },
+  ]);
   assert.match(description, /\*\*US · Normal — group streak 2 day\(s\)\*\*/);
   assert.match(description, /\*\*US · Hard — group streak 2 day\(s\)\*\*/);
   assert.match(description, /\*\*CA · Normal — group streak 1 day\(s\)\*\*/);

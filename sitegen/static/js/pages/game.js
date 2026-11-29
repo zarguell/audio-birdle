@@ -4,7 +4,12 @@ import {
   setLastPlayedMode,
 } from "../app.js";
 import { GAME_CONFIG } from "../core/constants.js";
-import { postBoardResult, startBoardSession } from "../core/activity.js";
+import {
+  getActivityDiagnostics,
+  getBoardError,
+  postBoardResult,
+  startBoardSession,
+} from "../core/activity.js";
 import { generateAnswerOptions } from "../core/answers.js";
 import { compareTaxonomy } from "../core/taxonomy.js";
 import { loadRegionBirds, loadRegions } from "../core/data.js";
@@ -43,6 +48,29 @@ const showFatalError = (message) => {
     onAction: () => window.location.reload(),
   });
   notify(message, { type: "error" });
+};
+
+/**
+ * The board is a side effect, so a failure must not block the reveal. It does
+ * need saying: inside Discord a missing card is otherwise invisible, and the
+ * player assumes the game posted.
+ */
+const reportBoardFailure = async (result) => {
+  await result;
+  const reason = getBoardError();
+  if (!reason) {
+    return;
+  }
+  const detail = getActivityDiagnostics();
+  const message =
+    reason === "no_channel"
+      ? "Could not post your result to Discord: this launch has no server channel. Reopen the Activity from the channel."
+      : "Could not post your result to Discord. Your game is saved here; try reopening the Activity.";
+  notify(detail ? `${message} (${reason}: ${detail})` : `${message} (${reason})`, {
+    type: "error",
+    duration: 8000,
+  });
+  console.warn("discord board failure", { reason, detail });
 };
 
 const renderPractice = (session) => {
@@ -157,7 +185,7 @@ const startDaily = async (region, regionBirds) => {
       });
       game = getDailyGame(key);
       if (game?.completed) {
-        void postBoardResult(game);
+        reportBoardFailure(postBoardResult(game));
       }
       render();
     },
@@ -174,7 +202,7 @@ const startDaily = async (region, regionBirds) => {
       });
       game = getDailyGame(key);
       if (game?.completed) {
-        void postBoardResult(game);
+        reportBoardFailure(postBoardResult(game));
       }
       render();
     },
