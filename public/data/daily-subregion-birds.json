@@ -2778,9 +2778,6 @@
         "id": "powowl1"
       },
       {
-        "id": "pucfai2"
-      },
-      {
         "id": "pughon1"
       },
       {
@@ -7823,9 +7820,6 @@
     ],
     "Northern Ireland": [
       {
-        "id": "barswa"
-      },
-      {
         "id": "batgod"
       },
       {
@@ -8073,6 +8067,9 @@
       },
       {
         "id": "rudtur"
+      },
+      {
+        "id": "santer1"
       },
       {
         "id": "skylar"
@@ -8405,9 +8402,6 @@
       },
       {
         "id": "norsho"
-      },
-      {
-        "id": "parjae"
       },
       {
         "id": "perfal"
@@ -8821,9 +8815,6 @@
       },
       {
         "id": "norsho"
-      },
-      {
-        "id": "parjae"
       },
       {
         "id": "perfal"
@@ -14352,6 +14343,9 @@
         "id": "anhing"
       },
       {
+        "id": "astfly"
+      },
+      {
         "id": "bacspa"
       },
       {
@@ -14694,9 +14688,6 @@
         "id": "musduc"
       },
       {
-        "id": "mutswa"
-      },
-      {
         "id": "naswar"
       },
       {
@@ -14803,6 +14794,9 @@
       },
       {
         "id": "rethaw"
+      },
+      {
+        "id": "retloo"
       },
       {
         "id": "rewbla"
@@ -15362,9 +15356,6 @@
         "id": "sander"
       },
       {
-        "id": "savspa"
-      },
-      {
         "id": "sheowl"
       },
       {
@@ -15652,9 +15643,6 @@
         "id": "calgul"
       },
       {
-        "id": "calhum"
-      },
-      {
         "id": "cangoo"
       },
       {
@@ -15886,16 +15874,10 @@
         "id": "gwfgoo"
       },
       {
-        "id": "gxwibi1"
-      },
-      {
         "id": "haiwoo"
       },
       {
         "id": "hamfly"
-      },
-      {
-        "id": "heegul"
       },
       {
         "id": "heptan"
@@ -16057,6 +16039,9 @@
         "id": "mxbhum1"
       },
       {
+        "id": "naswar"
+      },
+      {
         "id": "neocor"
       },
       {
@@ -16123,6 +16108,9 @@
         "id": "pibgre"
       },
       {
+        "id": "pingro"
+      },
+      {
         "id": "pinjay"
       },
       {
@@ -16163,6 +16151,9 @@
       },
       {
         "id": "rethaw"
+      },
+      {
+        "id": "retloo"
       },
       {
         "id": "rewbla"
@@ -16309,6 +16300,9 @@
         "id": "vichum"
       },
       {
+        "id": "vigswa"
+      },
+      {
         "id": "virrai"
       },
       {
@@ -16411,6 +16405,9 @@
     "Arkansas": [
       {
         "id": "ameavo"
+      },
+      {
+        "id": "amebit"
       },
       {
         "id": "amecro"
@@ -16905,6 +16902,9 @@
         "id": "wooduc"
       },
       {
+        "id": "x00759"
+      },
+      {
         "id": "y00475"
       },
       {
@@ -17264,6 +17264,9 @@
         "id": "cocboo1"
       },
       {
+        "id": "cockat"
+      },
+      {
         "id": "cogdov"
       },
       {
@@ -17463,6 +17466,9 @@
       },
       {
         "id": "heegul"
+      },
+      {
+        "id": "heptan"
       },
       {
         "id": "herthr"
@@ -17750,9 +17756,6 @@
         "id": "pagplo"
       },
       {
-        "id": "paibun"
-      },
-      {
         "id": "paired"
       },
       {
@@ -17817,9 +17820,6 @@
       },
       {
         "id": "rebsap"
-      },
-      {
-        "id": "rebtro"
       },
       {
         "id": "recpar"
@@ -17958,6 +17958,9 @@
       },
       {
         "id": "saypho"
+      },
+      {
+        "id": "scatan"
       },
       {
         "id": "scoori"
@@ -18116,6 +18119,9 @@
         "id": "wesgul"
       },
       {
+        "id": "weskin"
+      },
+      {
         "id": "wesmea"
       },
       {
@@ -18126,9 +18132,6 @@
       },
       {
         "id": "westan"
-      },
-      {
-        "id": "wetshe"
       },
       {
         "id": "whbnut"
@@ -18206,7 +18209,13 @@
         "id": "x00051"
       },
       {
+        "id": "x00053"
+      },
+      {
         "id": "x00059"
+      },
+      {
+        "id": "x00415"
       },
       {
         "id": "x00420"
@@ -18219,6 +18228,9 @@
       },
       {
         "id": "x00457"
+      },
+      {
+        "id": "x00610"
       },
       {
         "id": "x00662"
@@ -18279,6 +18291,9 @@
       }
     ],
     "Colorado": [
+      {
+        "id": "ambduc"
+      },
       {
         "id": "ameavo"
       },
@@ -18529,6 +18544,9 @@
         "id": "gamqua"
       },
       {
+        "id": "gbbgul"
+      },
+      {
         "id": "gcrfin"
       },
       {
@@ -18566,6 +18584,9 @@
       },
       {
         "id": "grhowl"
+      },
+      {
+        "id": "grnher"
       },
       {
         "id": "grtgra"
@@ -18688,9 +18709,6 @@
         "id": "nopowl"
       },
       {
-        "id": "norbob"
-      },
-      {
         "id": "norcar"
       },
       {
@@ -18742,9 +18760,6 @@
         "id": "pinsis"
       },
       {
-        "id": "pinwar"
-      },
-      {
         "id": "prafal"
       },
       {
@@ -18767,6 +18782,9 @@
       },
       {
         "id": "redpha1"
+      },
+      {
+        "id": "redpol1"
       },
       {
         "id": "rengre"
@@ -18907,9 +18925,6 @@
         "id": "whevir"
       },
       {
-        "id": "whtpta1"
-      },
-      {
         "id": "whtspa"
       },
       {
@@ -18932,6 +18947,12 @@
       },
       {
         "id": "wooscj2"
+      },
+      {
+        "id": "x00197"
+      },
+      {
+        "id": "x00414"
       },
       {
         "id": "x00420"
@@ -19074,9 +19095,6 @@
         "id": "buffle"
       },
       {
-        "id": "buggna"
-      },
-      {
         "id": "buhvir"
       },
       {
@@ -19194,9 +19212,6 @@
         "id": "gockin"
       },
       {
-        "id": "goleag"
-      },
-      {
         "id": "grbher3"
       },
       {
@@ -19219,6 +19234,9 @@
       },
       {
         "id": "grycat"
+      },
+      {
+        "id": "gwfgoo"
       },
       {
         "id": "haiwoo"
@@ -19820,6 +19838,9 @@
         "id": "mutswa"
       },
       {
+        "id": "norbob"
+      },
+      {
         "id": "norcar"
       },
       {
@@ -19839,6 +19860,9 @@
       },
       {
         "id": "norsho"
+      },
+      {
+        "id": "nswowl"
       },
       {
         "id": "orcwar"
@@ -19881,6 +19905,9 @@
       },
       {
         "id": "redhea"
+      },
+      {
+        "id": "rehwoo"
       },
       {
         "id": "reshaw"
@@ -19932,9 +19959,6 @@
       },
       {
         "id": "savspa"
-      },
-      {
-        "id": "seaspa"
       },
       {
         "id": "semplo"
@@ -20281,9 +20305,6 @@
         "id": "redhea"
       },
       {
-        "id": "rehwoo"
-      },
-      {
         "id": "reshaw"
       },
       {
@@ -20628,6 +20649,9 @@
         "id": "comloo"
       },
       {
+        "id": "commer"
+      },
+      {
         "id": "commyn"
       },
       {
@@ -20668,6 +20692,9 @@
       },
       {
         "id": "eamwre1"
+      },
+      {
+        "id": "eargre"
       },
       {
         "id": "easblu"
@@ -20808,6 +20835,9 @@
         "id": "houwre"
       },
       {
+        "id": "incdov"
+      },
+      {
         "id": "indbun"
       },
       {
@@ -20869,9 +20899,6 @@
       },
       {
         "id": "lotduc"
-      },
-      {
-        "id": "lotjae"
       },
       {
         "id": "louwat"
@@ -20992,6 +21019,9 @@
       },
       {
         "id": "parjae"
+      },
+      {
+        "id": "pecsan"
       },
       {
         "id": "perfal"
@@ -21117,9 +21147,6 @@
         "id": "rufhum"
       },
       {
-        "id": "rusbla"
-      },
-      {
         "id": "sancra"
       },
       {
@@ -21142,9 +21169,6 @@
       },
       {
         "id": "semplo"
-      },
-      {
-        "id": "semsan"
       },
       {
         "id": "shbdow"
@@ -21392,6 +21416,9 @@
         "id": "amepip"
       },
       {
+        "id": "amered"
+      },
+      {
         "id": "amerob"
       },
       {
@@ -21438,6 +21465,9 @@
       },
       {
         "id": "bkbplo"
+      },
+      {
+        "id": "bkbwar"
       },
       {
         "id": "blksco2"
@@ -21564,6 +21594,9 @@
       },
       {
         "id": "daejun"
+      },
+      {
+        "id": "dickci"
       },
       {
         "id": "doccor"
@@ -21731,9 +21764,6 @@
         "id": "mallar3"
       },
       {
-        "id": "margod"
-      },
-      {
         "id": "merlin"
       },
       {
@@ -21764,9 +21794,6 @@
         "id": "normoc"
       },
       {
-        "id": "norpar"
-      },
-      {
         "id": "norpin"
       },
       {
@@ -21786,9 +21813,6 @@
       },
       {
         "id": "osprey"
-      },
-      {
-        "id": "ovenbi1"
       },
       {
         "id": "pacloo"
@@ -21834,6 +21858,9 @@
       },
       {
         "id": "rebwoo"
+      },
+      {
+        "id": "recwoo"
       },
       {
         "id": "redcro"
@@ -22004,6 +22031,9 @@
         "id": "whtspa"
       },
       {
+        "id": "whwdov"
+      },
+      {
         "id": "whwsco2"
       },
       {
@@ -22029,6 +22059,9 @@
       },
       {
         "id": "woosto"
+      },
+      {
+        "id": "x00197"
       },
       {
         "id": "y00475"
@@ -22072,9 +22105,6 @@
         "id": "bcnher"
       },
       {
-        "id": "bkbplo"
-      },
-      {
         "id": "bkfalb"
       },
       {
@@ -22109,9 +22139,6 @@
       },
       {
         "id": "buffle"
-      },
-      {
-        "id": "bulpet"
       },
       {
         "id": "burpar"
@@ -22159,6 +22186,9 @@
         "id": "elepai4"
       },
       {
+        "id": "elepai5"
+      },
+      {
         "id": "ercfra"
       },
       {
@@ -22166,6 +22196,9 @@
       },
       {
         "id": "gargan"
+      },
+      {
+        "id": "glwgul"
       },
       {
         "id": "gnwtea"
@@ -22276,12 +22309,6 @@
         "id": "omao"
       },
       {
-        "id": "orcwax"
-      },
-      {
-        "id": "osprey"
-      },
-      {
         "id": "pagplo"
       },
       {
@@ -22372,9 +22399,6 @@
         "id": "sooshe"
       },
       {
-        "id": "sooter1"
-      },
-      {
         "id": "spodov"
       },
       {
@@ -22384,6 +22408,9 @@
         "id": "trspet"
       },
       {
+        "id": "tufduc"
+      },
+      {
         "id": "wantat1"
       },
       {
@@ -22391,9 +22418,6 @@
       },
       {
         "id": "wesmea"
-      },
-      {
-        "id": "wessan"
       },
       {
         "id": "wetshe"
@@ -22424,6 +22448,9 @@
       },
       {
         "id": "x00423"
+      },
+      {
+        "id": "y00315"
       },
       {
         "id": "yebcar"
@@ -22513,6 +22540,9 @@
       },
       {
         "id": "brnowl"
+      },
+      {
+        "id": "brnpel"
       },
       {
         "id": "buffle"
@@ -22869,10 +22899,10 @@
         "id": "shtgro"
       },
       {
-        "id": "snobun"
+        "id": "snogoo"
       },
       {
-        "id": "snogoo"
+        "id": "solsan"
       },
       {
         "id": "sonspa"
@@ -22885,9 +22915,6 @@
       },
       {
         "id": "stejay"
-      },
-      {
-        "id": "sursco"
       },
       {
         "id": "swaspa"
@@ -22938,9 +22965,6 @@
         "id": "wiltur"
       },
       {
-        "id": "wlswar"
-      },
-      {
         "id": "wooduc"
       },
       {
@@ -22985,9 +23009,6 @@
         "id": "amewig"
       },
       {
-        "id": "amewoo"
-      },
-      {
         "id": "amhgul1"
       },
       {
@@ -23000,6 +23021,9 @@
         "id": "baleag"
       },
       {
+        "id": "bbwduc"
+      },
+      {
         "id": "bcnher"
       },
       {
@@ -23010,6 +23034,9 @@
       },
       {
         "id": "bkchum"
+      },
+      {
+        "id": "bkhgro"
       },
       {
         "id": "bklkit"
@@ -23225,6 +23252,9 @@
         "id": "lessca"
       },
       {
+        "id": "limpki"
+      },
+      {
         "id": "linspa"
       },
       {
@@ -23271,9 +23301,6 @@
       },
       {
         "id": "norshr4"
-      },
-      {
-        "id": "norwat"
       },
       {
         "id": "nswowl"
@@ -23456,6 +23483,9 @@
         "id": "x00004"
       },
       {
+        "id": "x00197"
+      },
+      {
         "id": "y00475"
       },
       {
@@ -23471,9 +23501,6 @@
     "Indiana": [
       {
         "id": "ambduc"
-      },
-      {
-        "id": "amebit"
       },
       {
         "id": "amecro"
@@ -23740,13 +23767,7 @@
         "id": "lessca"
       },
       {
-        "id": "lesyel"
-      },
-      {
         "id": "linspa"
-      },
-      {
-        "id": "lobdow"
       },
       {
         "id": "lotduc"
@@ -23768,9 +23789,6 @@
       },
       {
         "id": "mutswa"
-      },
-      {
-        "id": "naswar"
       },
       {
         "id": "norbob"
@@ -23845,6 +23863,9 @@
         "id": "redhea"
       },
       {
+        "id": "redpha1"
+      },
+      {
         "id": "rehwoo"
       },
       {
@@ -23905,9 +23926,6 @@
         "id": "savspa"
       },
       {
-        "id": "semsan"
-      },
-      {
         "id": "sheowl"
       },
       {
@@ -23923,13 +23941,7 @@
         "id": "sonspa"
       },
       {
-        "id": "sora"
-      },
-      {
         "id": "sposan"
-      },
-      {
-        "id": "stisan"
       },
       {
         "id": "sursco"
@@ -23960,9 +23972,6 @@
       },
       {
         "id": "wesgre"
-      },
-      {
-        "id": "wesmea"
       },
       {
         "id": "whbnut"
@@ -24135,6 +24144,9 @@
         "id": "easblu"
       },
       {
+        "id": "easmea"
+      },
+      {
         "id": "eucdov"
       },
       {
@@ -24225,9 +24237,6 @@
         "id": "leasan"
       },
       {
-        "id": "lecspa"
-      },
-      {
         "id": "lessca"
       },
       {
@@ -24271,9 +24280,6 @@
       },
       {
         "id": "nswowl"
-      },
-      {
-        "id": "orcwar"
       },
       {
         "id": "osprey"
@@ -24361,9 +24367,6 @@
       },
       {
         "id": "saypho"
-      },
-      {
-        "id": "sedwre1"
       },
       {
         "id": "sheowl"
@@ -24588,9 +24591,6 @@
       },
       {
         "id": "chclon"
-      },
-      {
-        "id": "chirav"
       },
       {
         "id": "chispa"
@@ -24821,6 +24821,9 @@
         "id": "norshr4"
       },
       {
+        "id": "nrwswa"
+      },
+      {
         "id": "orcwar"
       },
       {
@@ -24840,9 +24843,6 @@
       },
       {
         "id": "pinsis"
-      },
-      {
-        "id": "pinwar"
       },
       {
         "id": "prafal"
@@ -24951,6 +24951,9 @@
       },
       {
         "id": "spotow"
+      },
+      {
+        "id": "sumtan"
       },
       {
         "id": "swaspa"
@@ -25078,9 +25081,6 @@
         "id": "bkchum"
       },
       {
-        "id": "blksco2"
-      },
-      {
         "id": "blkvul"
       },
       {
@@ -25111,9 +25111,6 @@
         "id": "buffle"
       },
       {
-        "id": "buhvir"
-      },
-      {
         "id": "cacgoo1"
       },
       {
@@ -25124,9 +25121,6 @@
       },
       {
         "id": "carwre"
-      },
-      {
-        "id": "categr1"
       },
       {
         "id": "cedwax"
@@ -25382,6 +25376,9 @@
       },
       {
         "id": "rocpig"
+      },
+      {
+        "id": "rosgoo"
       },
       {
         "id": "ruckin"
@@ -25833,6 +25830,9 @@
         "id": "leabit"
       },
       {
+        "id": "leafly"
+      },
+      {
         "id": "leasan"
       },
       {
@@ -25920,6 +25920,9 @@
         "id": "norsho"
       },
       {
+        "id": "norwat"
+      },
+      {
         "id": "nrwswa"
       },
       {
@@ -25960,6 +25963,9 @@
       },
       {
         "id": "pomjae"
+      },
+      {
+        "id": "prawar"
       },
       {
         "id": "purfin"
@@ -26055,9 +26061,6 @@
         "id": "sctfly"
       },
       {
-        "id": "seaspa"
-      },
-      {
         "id": "sedwre1"
       },
       {
@@ -26128,9 +26131,6 @@
       },
       {
         "id": "virrai"
-      },
-      {
-        "id": "wesfly"
       },
       {
         "id": "weskin"
@@ -26265,9 +26265,6 @@
       },
       {
         "id": "bargol"
-      },
-      {
-        "id": "bcnher"
       },
       {
         "id": "belkin1"
@@ -26441,9 +26438,6 @@
         "id": "grbher3"
       },
       {
-        "id": "grcfly"
-      },
-      {
         "id": "grecor"
       },
       {
@@ -26562,9 +26556,6 @@
       },
       {
         "id": "orcwar"
-      },
-      {
-        "id": "osprey"
       },
       {
         "id": "palwar"
@@ -26738,6 +26729,9 @@
         "id": "x00004"
       },
       {
+        "id": "x00759"
+      },
+      {
         "id": "y00475"
       },
       {
@@ -26878,9 +26872,6 @@
         "id": "cacgoo1"
       },
       {
-        "id": "calhum"
-      },
-      {
         "id": "camwar"
       },
       {
@@ -26990,9 +26981,6 @@
       },
       {
         "id": "gbbgul"
-      },
-      {
-        "id": "glagul"
       },
       {
         "id": "gnwtea"
@@ -27232,9 +27220,6 @@
         "id": "rocpig"
       },
       {
-        "id": "rolhaw"
-      },
-      {
         "id": "royter1"
       },
       {
@@ -27293,9 +27278,6 @@
       },
       {
         "id": "sora"
-      },
-      {
-        "id": "sposan"
       },
       {
         "id": "sstspa"
@@ -27502,6 +27484,9 @@
       },
       {
         "id": "buffle"
+      },
+      {
+        "id": "buggna"
       },
       {
         "id": "buhvir"
@@ -27927,9 +27912,6 @@
         "id": "snobun"
       },
       {
-        "id": "snoegr"
-      },
-      {
         "id": "snogoo"
       },
       {
@@ -28172,6 +28154,9 @@
         "id": "comrav"
       },
       {
+        "id": "comyel"
+      },
+      {
         "id": "coohaw"
       },
       {
@@ -28310,6 +28295,9 @@
         "id": "lesyel"
       },
       {
+        "id": "linspa"
+      },
+      {
         "id": "litgul"
       },
       {
@@ -28386,6 +28374,9 @@
       },
       {
         "id": "pinsis"
+      },
+      {
+        "id": "pinwar"
       },
       {
         "id": "purfin"
@@ -28526,6 +28517,9 @@
         "id": "whcspa"
       },
       {
+        "id": "whevir"
+      },
+      {
         "id": "whtspa"
       },
       {
@@ -28598,9 +28592,6 @@
       },
       {
         "id": "amwpel"
-      },
-      {
-        "id": "baisan"
       },
       {
         "id": "baleag"
@@ -28750,6 +28741,9 @@
         "id": "goleag"
       },
       {
+        "id": "gragoo"
+      },
+      {
         "id": "grbher3"
       },
       {
@@ -28763,9 +28757,6 @@
       },
       {
         "id": "grhowl"
-      },
-      {
-        "id": "grpchi"
       },
       {
         "id": "grycat"
@@ -28999,9 +28990,6 @@
         "id": "tunswa"
       },
       {
-        "id": "turvul"
-      },
-      {
         "id": "whbnut"
       },
       {
@@ -29033,9 +29021,6 @@
       },
       {
         "id": "x00039"
-      },
-      {
-        "id": "x00420"
       },
       {
         "id": "y00475"
@@ -29101,6 +29086,9 @@
       },
       {
         "id": "baleag"
+      },
+      {
+        "id": "balori"
       },
       {
         "id": "bbwduc"
@@ -29305,9 +29293,6 @@
       },
       {
         "id": "haiwoo"
-      },
-      {
-        "id": "henspa"
       },
       {
         "id": "herthr"
@@ -29553,9 +29538,6 @@
         "id": "sprpip"
       },
       {
-        "id": "stisan"
-      },
-      {
         "id": "swaspa"
       },
       {
@@ -29693,9 +29675,6 @@
         "id": "bkcchi"
       },
       {
-        "id": "blksco2"
-      },
-      {
         "id": "blkvul"
       },
       {
@@ -29730,6 +29709,9 @@
       },
       {
         "id": "cacgoo1"
+      },
+      {
+        "id": "camwar"
       },
       {
         "id": "cangoo"
@@ -29837,9 +29819,6 @@
         "id": "gockin"
       },
       {
-        "id": "goleag"
-      },
-      {
         "id": "grbher3"
       },
       {
@@ -29859,9 +29838,6 @@
       },
       {
         "id": "grnher"
-      },
-      {
-        "id": "grtgra"
       },
       {
         "id": "grycat"
@@ -29966,13 +29942,13 @@
         "id": "norshr4"
       },
       {
-        "id": "nswowl"
-      },
-      {
         "id": "orcwar"
       },
       {
         "id": "osprey"
+      },
+      {
+        "id": "pacloo"
       },
       {
         "id": "palwar"
@@ -30026,6 +30002,9 @@
         "id": "rethaw"
       },
       {
+        "id": "retloo"
+      },
+      {
         "id": "rewbla"
       },
       {
@@ -30065,6 +30044,9 @@
         "id": "savspa"
       },
       {
+        "id": "saypho"
+      },
+      {
         "id": "sctfly"
       },
       {
@@ -30090,6 +30072,9 @@
       },
       {
         "id": "sora"
+      },
+      {
+        "id": "sposan"
       },
       {
         "id": "spotow"
@@ -30214,9 +30199,6 @@
         "id": "bargol"
       },
       {
-        "id": "barswa"
-      },
-      {
         "id": "belkin1"
       },
       {
@@ -30251,9 +30233,6 @@
       },
       {
         "id": "buffle"
-      },
-      {
-        "id": "buwtea"
       },
       {
         "id": "cacgoo1"
@@ -30373,6 +30352,9 @@
         "id": "grhowl"
       },
       {
+        "id": "grtgra"
+      },
+      {
         "id": "gryjay"
       },
       {
@@ -30434,6 +30416,9 @@
       },
       {
         "id": "merlin"
+      },
+      {
+        "id": "mewgul2"
       },
       {
         "id": "mouchi"
@@ -30593,9 +30578,6 @@
       },
       {
         "id": "sursco"
-      },
-      {
-        "id": "swaspa"
       },
       {
         "id": "towsol"
@@ -31080,6 +31062,9 @@
         "id": "sursco"
       },
       {
+        "id": "swagoo1"
+      },
+      {
         "id": "swaspa"
       },
       {
@@ -31090,6 +31075,12 @@
       },
       {
         "id": "tuftit"
+      },
+      {
+        "id": "tunswa"
+      },
+      {
+        "id": "turvul"
       },
       {
         "id": "virrai"
@@ -31128,10 +31119,10 @@
         "id": "wooduc"
       },
       {
-        "id": "y00475"
+        "id": "x00776"
       },
       {
-        "id": "y00478"
+        "id": "y00475"
       },
       {
         "id": "yebsap"
@@ -31212,6 +31203,9 @@
       },
       {
         "id": "blkpho"
+      },
+      {
+        "id": "blksco2"
       },
       {
         "id": "bnhcow"
@@ -31439,6 +31433,9 @@
         "id": "leasan"
       },
       {
+        "id": "lecthr"
+      },
+      {
         "id": "lesgol"
       },
       {
@@ -31472,9 +31469,6 @@
         "id": "marwre1"
       },
       {
-        "id": "mdxmal1"
-      },
-      {
         "id": "merlin"
       },
       {
@@ -31491,6 +31485,9 @@
       },
       {
         "id": "mouqua"
+      },
+      {
+        "id": "musduc"
       },
       {
         "id": "neocor"
@@ -31530,6 +31527,9 @@
       },
       {
         "id": "pacwre1"
+      },
+      {
+        "id": "pecsan"
       },
       {
         "id": "perfal"
@@ -31641,6 +31641,9 @@
       },
       {
         "id": "stejay"
+      },
+      {
+        "id": "sursco"
       },
       {
         "id": "swagoo1"
@@ -31993,22 +31996,13 @@
         "id": "laplon"
       },
       {
-        "id": "lbbgul"
-      },
-      {
         "id": "lessca"
-      },
-      {
-        "id": "litgul"
       },
       {
         "id": "lotduc"
       },
       {
         "id": "mallar3"
-      },
-      {
-        "id": "manshe"
       },
       {
         "id": "merlin"
@@ -32095,6 +32089,9 @@
         "id": "redcro"
       },
       {
+        "id": "redpol1"
+      },
+      {
         "id": "rengre"
       },
       {
@@ -32126,9 +32123,6 @@
       },
       {
         "id": "ruckin"
-      },
-      {
-        "id": "rudduc"
       },
       {
         "id": "rufgro"
@@ -32272,9 +32266,6 @@
       },
       {
         "id": "barswa"
-      },
-      {
-        "id": "bawwar"
       },
       {
         "id": "bcnher"
@@ -32646,7 +32637,7 @@
         "id": "osprey"
       },
       {
-        "id": "ovenbi1"
+        "id": "paibun"
       },
       {
         "id": "palwar"
@@ -32964,6 +32955,9 @@
       },
       {
         "id": "babwar"
+      },
+      {
+        "id": "baispa"
       },
       {
         "id": "baleag"
@@ -33506,6 +33500,9 @@
         "id": "scaqua"
       },
       {
+        "id": "sheowl"
+      },
+      {
         "id": "shshaw"
       },
       {
@@ -33582,6 +33579,9 @@
       },
       {
         "id": "wesowl1"
+      },
+      {
+        "id": "westan"
       },
       {
         "id": "whbnut"
@@ -33688,9 +33688,6 @@
         "id": "amtspa"
       },
       {
-        "id": "astfly"
-      },
-      {
         "id": "baisan"
       },
       {
@@ -33766,13 +33763,7 @@
         "id": "brncre"
       },
       {
-        "id": "brnpel"
-      },
-      {
         "id": "brnthr"
-      },
-      {
-        "id": "btbwar"
       },
       {
         "id": "budger"
@@ -34213,6 +34204,9 @@
         "id": "rusbla"
       },
       {
+        "id": "sabgul"
+      },
+      {
         "id": "sancra"
       },
       {
@@ -34464,16 +34458,10 @@
         "id": "bklkit"
       },
       {
-        "id": "bknsti"
-      },
-      {
         "id": "blksco2"
       },
       {
         "id": "blkski"
-      },
-      {
-        "id": "blkswa"
       },
       {
         "id": "blkvul"
@@ -34531,9 +34519,6 @@
       },
       {
         "id": "calgul"
-      },
-      {
-        "id": "calhum"
       },
       {
         "id": "camwar"
@@ -34662,6 +34647,9 @@
         "id": "gbbgul"
       },
       {
+        "id": "gloibi"
+      },
+      {
         "id": "gnwtea"
       },
       {
@@ -34738,6 +34726,9 @@
       },
       {
         "id": "lbbgul"
+      },
+      {
+        "id": "leabit"
       },
       {
         "id": "leafly"
@@ -34819,6 +34810,9 @@
       },
       {
         "id": "nstspa"
+      },
+      {
+        "id": "nswowl"
       },
       {
         "id": "orcwar"
@@ -34933,9 +34927,6 @@
       },
       {
         "id": "rufgro"
-      },
-      {
-        "id": "rufhum"
       },
       {
         "id": "rusbla"
@@ -35189,6 +35180,9 @@
         "id": "cedwax"
       },
       {
+        "id": "chispa"
+      },
+      {
         "id": "comgol"
       },
       {
@@ -35250,6 +35244,9 @@
       },
       {
         "id": "gresca"
+      },
+      {
+        "id": "greyel"
       },
       {
         "id": "grhowl"
@@ -35336,16 +35333,10 @@
         "id": "nswowl"
       },
       {
-        "id": "osprey"
-      },
-      {
         "id": "perfal"
       },
       {
         "id": "pilwoo"
-      },
-      {
-        "id": "pingro"
       },
       {
         "id": "pinsis"
@@ -35402,6 +35393,9 @@
         "id": "rudduc"
       },
       {
+        "id": "rusbla"
+      },
+      {
         "id": "sancra"
       },
       {
@@ -35418,6 +35412,9 @@
       },
       {
         "id": "snogoo"
+      },
+      {
+        "id": "snoowl1"
       },
       {
         "id": "towsol"
@@ -35552,6 +35549,9 @@
       },
       {
         "id": "cacgoo1"
+      },
+      {
+        "id": "calhum"
       },
       {
         "id": "cangoo"
@@ -35737,13 +35737,7 @@
         "id": "lessca"
       },
       {
-        "id": "lesyel"
-      },
-      {
         "id": "libher"
-      },
-      {
-        "id": "limpki"
       },
       {
         "id": "litgul"
@@ -35768,6 +35762,9 @@
       },
       {
         "id": "moudov"
+      },
+      {
+        "id": "musduc"
       },
       {
         "id": "mutswa"
@@ -35798,6 +35795,9 @@
       },
       {
         "id": "norshr4"
+      },
+      {
+        "id": "nrwswa"
       },
       {
         "id": "nswowl"
@@ -35944,9 +35944,6 @@
         "id": "turvul"
       },
       {
-        "id": "vesspa"
-      },
-      {
         "id": "virrai"
       },
       {
@@ -35987,12 +35984,6 @@
       },
       {
         "id": "x00612"
-      },
-      {
-        "id": "x00759"
-      },
-      {
-        "id": "x01134"
       },
       {
         "id": "y00475"
@@ -36564,9 +36555,6 @@
         "id": "whcspa"
       },
       {
-        "id": "whfibi"
-      },
-      {
         "id": "whocra"
       },
       {
@@ -36574,6 +36562,9 @@
       },
       {
         "id": "whwdov"
+      },
+      {
+        "id": "willet3"
       },
       {
         "id": "wilsni1"
@@ -36606,9 +36597,6 @@
     "Oregon": [
       {
         "id": "acowoo"
-      },
-      {
-        "id": "ameavo"
       },
       {
         "id": "amebit"
@@ -36743,6 +36731,9 @@
         "id": "buffle"
       },
       {
+        "id": "bulori"
+      },
+      {
         "id": "burowl"
       },
       {
@@ -36798,9 +36789,6 @@
       },
       {
         "id": "clanut"
-      },
-      {
-        "id": "clcspa"
       },
       {
         "id": "comgol"
@@ -36965,6 +36953,9 @@
         "id": "larspa"
       },
       {
+        "id": "lbbgul"
+      },
+      {
         "id": "leasan"
       },
       {
@@ -37074,9 +37065,6 @@
       },
       {
         "id": "pacwre1"
-      },
-      {
-        "id": "paibun"
       },
       {
         "id": "palwar"
@@ -37253,6 +37241,9 @@
         "id": "swaspa"
       },
       {
+        "id": "tenwar"
+      },
+      {
         "id": "towsol"
       },
       {
@@ -37280,16 +37271,13 @@
         "id": "varthr"
       },
       {
-        "id": "verfly"
-      },
-      {
         "id": "virrai"
       },
       {
-        "id": "virwar"
+        "id": "wesblu"
       },
       {
-        "id": "wesblu"
+        "id": "wesfly"
       },
       {
         "id": "wesgre"
@@ -37356,9 +37344,6 @@
       },
       {
         "id": "x00051"
-      },
-      {
-        "id": "x00059"
       },
       {
         "id": "x00420"
@@ -37628,9 +37613,6 @@
       },
       {
         "id": "haiwoo"
-      },
-      {
-        "id": "hamfly"
       },
       {
         "id": "herthr"
@@ -38058,9 +38040,6 @@
         "id": "brnthr"
       },
       {
-        "id": "btnwar"
-      },
-      {
         "id": "buffle"
       },
       {
@@ -38244,9 +38223,6 @@
         "id": "lesyel"
       },
       {
-        "id": "linspa"
-      },
-      {
         "id": "lotduc"
       },
       {
@@ -38293,9 +38269,6 @@
       },
       {
         "id": "osprey"
-      },
-      {
-        "id": "pacloo"
       },
       {
         "id": "paibun"
@@ -38416,9 +38389,6 @@
       },
       {
         "id": "swaspa"
-      },
-      {
-        "id": "tenwar"
       },
       {
         "id": "towwar"
@@ -38546,6 +38516,9 @@
         "id": "balori"
       },
       {
+        "id": "barswa"
+      },
+      {
         "id": "bawwar"
       },
       {
@@ -38603,6 +38576,9 @@
         "id": "brnthr"
       },
       {
+        "id": "btnwar"
+      },
+      {
         "id": "buffle"
       },
       {
@@ -38613,6 +38589,9 @@
       },
       {
         "id": "buwtea"
+      },
+      {
+        "id": "camwar"
       },
       {
         "id": "cangoo"
@@ -38630,6 +38609,9 @@
         "id": "categr1"
       },
       {
+        "id": "cavswa"
+      },
+      {
         "id": "cedwax"
       },
       {
@@ -38643,6 +38625,9 @@
       },
       {
         "id": "cogdov"
+      },
+      {
+        "id": "comeid"
       },
       {
         "id": "comgal1"
@@ -38810,6 +38795,9 @@
         "id": "linspa"
       },
       {
+        "id": "lobcur"
+      },
+      {
         "id": "lobdow"
       },
       {
@@ -38835,6 +38823,9 @@
       },
       {
         "id": "mutswa"
+      },
+      {
+        "id": "naswar"
       },
       {
         "id": "norbob"
@@ -38978,10 +38969,10 @@
         "id": "rusbla"
       },
       {
-        "id": "sander"
+        "id": "sancra"
       },
       {
-        "id": "santer1"
+        "id": "sander"
       },
       {
         "id": "savspa"
@@ -38997,6 +38988,9 @@
       },
       {
         "id": "shbdow"
+      },
+      {
+        "id": "sheowl"
       },
       {
         "id": "shshaw"
@@ -39089,6 +39083,9 @@
         "id": "winwre3"
       },
       {
+        "id": "wlswar"
+      },
+      {
         "id": "wooduc"
       },
       {
@@ -39101,10 +39098,16 @@
         "id": "ycnher"
       },
       {
+        "id": "yebcha"
+      },
+      {
         "id": "yebcuc"
       },
       {
         "id": "yebsap"
+      },
+      {
+        "id": "yehbla"
       },
       {
         "id": "yerwar"
@@ -39166,9 +39169,6 @@
         "id": "bongul"
       },
       {
-        "id": "brdowl"
-      },
-      {
         "id": "brebla"
       },
       {
@@ -39218,6 +39218,9 @@
       },
       {
         "id": "dunlin"
+      },
+      {
+        "id": "easblu"
       },
       {
         "id": "easowl1"
@@ -39344,6 +39347,9 @@
       },
       {
         "id": "purfin"
+      },
+      {
+        "id": "pygnut"
       },
       {
         "id": "rebmer"
@@ -39493,6 +39499,9 @@
       },
       {
         "id": "amwpel"
+      },
+      {
+        "id": "astfly"
       },
       {
         "id": "baleag"
@@ -39852,9 +39861,6 @@
         "id": "rocpig"
       },
       {
-        "id": "rolhaw"
-      },
-      {
         "id": "rosgoo"
       },
       {
@@ -40166,9 +40172,6 @@
         "id": "brwhaw"
       },
       {
-        "id": "btbwar"
-      },
-      {
         "id": "btnwar"
       },
       {
@@ -40209,9 +40212,6 @@
       },
       {
         "id": "calhum"
-      },
-      {
-        "id": "camwar"
       },
       {
         "id": "cangoo"
@@ -41030,9 +41030,6 @@
         "id": "semplo"
       },
       {
-        "id": "semsan"
-      },
-      {
         "id": "shbdow"
       },
       {
@@ -41088,6 +41085,9 @@
       },
       {
         "id": "swaspa"
+      },
+      {
+        "id": "sxrgoo1"
       },
       {
         "id": "tenwar"
@@ -41250,9 +41250,6 @@
       },
       {
         "id": "x00820"
-      },
-      {
-        "id": "x00922"
       },
       {
         "id": "x00958"
@@ -41650,9 +41647,6 @@
         "id": "linspa"
       },
       {
-        "id": "litgul"
-      },
-      {
         "id": "lobdow"
       },
       {
@@ -41758,6 +41752,9 @@
         "id": "prafal"
       },
       {
+        "id": "purfin"
+      },
+      {
         "id": "pygnut"
       },
       {
@@ -41833,9 +41830,6 @@
         "id": "rufgro"
       },
       {
-        "id": "rusbla"
-      },
-      {
         "id": "sagspa1"
       },
       {
@@ -41864,9 +41858,6 @@
       },
       {
         "id": "snogoo"
-      },
-      {
-        "id": "snoplo5"
       },
       {
         "id": "sonspa"
@@ -41906,9 +41897,6 @@
       },
       {
         "id": "tunswa"
-      },
-      {
-        "id": "turvul"
       },
       {
         "id": "varthr"
@@ -42186,9 +42174,6 @@
         "id": "lessca"
       },
       {
-        "id": "litgul"
-      },
-      {
         "id": "lotduc"
       },
       {
@@ -42216,6 +42201,9 @@
         "id": "normoc"
       },
       {
+        "id": "norpar"
+      },
+      {
         "id": "norpin"
       },
       {
@@ -42226,6 +42214,9 @@
       },
       {
         "id": "nswowl"
+      },
+      {
+        "id": "osprey"
       },
       {
         "id": "perfal"
@@ -42324,6 +42315,9 @@
         "id": "sursco"
       },
       {
+        "id": "swaspa"
+      },
+      {
         "id": "tuftit"
       },
       {
@@ -42413,9 +42407,6 @@
         "id": "amwpel"
       },
       {
-        "id": "anhing"
-      },
-      {
         "id": "astfly"
       },
       {
@@ -42495,9 +42486,6 @@
       },
       {
         "id": "buhvir"
-      },
-      {
-        "id": "buwtea"
       },
       {
         "id": "cacgoo1"
@@ -42632,9 +42620,6 @@
         "id": "grbher3"
       },
       {
-        "id": "grecor"
-      },
-      {
         "id": "greegr"
       },
       {
@@ -42645,9 +42630,6 @@
       },
       {
         "id": "grhowl"
-      },
-      {
-        "id": "grnher"
       },
       {
         "id": "grycat"
@@ -42765,9 +42747,6 @@
       },
       {
         "id": "norgan"
-      },
-      {
-        "id": "norgos"
       },
       {
         "id": "norhar2"
@@ -43010,9 +42989,6 @@
         "id": "whcspa"
       },
       {
-        "id": "whevir"
-      },
-      {
         "id": "whiibi"
       },
       {
@@ -43050,9 +43026,6 @@
       },
       {
         "id": "y00478"
-      },
-      {
-        "id": "y00678"
       },
       {
         "id": "yebcha"
@@ -43321,6 +43294,9 @@
         "id": "gcrfin"
       },
       {
+        "id": "glagul"
+      },
+      {
         "id": "glwgul"
       },
       {
@@ -43438,9 +43414,6 @@
         "id": "linspa"
       },
       {
-        "id": "lobcur"
-      },
-      {
         "id": "lobdow"
       },
       {
@@ -43528,12 +43501,6 @@
         "id": "pacwre1"
       },
       {
-        "id": "palwar"
-      },
-      {
-        "id": "parjae"
-      },
-      {
         "id": "pelcor"
       },
       {
@@ -43586,9 +43553,6 @@
       },
       {
         "id": "redpha1"
-      },
-      {
-        "id": "redpol1"
       },
       {
         "id": "rengre"
@@ -43648,9 +43612,6 @@
         "id": "rusbla"
       },
       {
-        "id": "saggro"
-      },
-      {
         "id": "sancra"
       },
       {
@@ -43675,9 +43636,6 @@
         "id": "shshaw"
       },
       {
-        "id": "shtshe"
-      },
-      {
         "id": "snobun"
       },
       {
@@ -43700,9 +43658,6 @@
       },
       {
         "id": "spotow"
-      },
-      {
-        "id": "sprgro"
       },
       {
         "id": "stejay"
@@ -43923,10 +43878,10 @@
         "id": "brncre"
       },
       {
-        "id": "brnowl"
+        "id": "buffle"
       },
       {
-        "id": "buffle"
+        "id": "buwtea"
       },
       {
         "id": "cangoo"
@@ -44023,9 +43978,6 @@
       },
       {
         "id": "grhowl"
-      },
-      {
-        "id": "grnher"
       },
       {
         "id": "grycat"
@@ -44282,9 +44234,6 @@
         "id": "barswa"
       },
       {
-        "id": "bcnher"
-      },
-      {
         "id": "belkin1"
       },
       {
@@ -44312,9 +44261,6 @@
         "id": "brdowl"
       },
       {
-        "id": "brebla"
-      },
-      {
         "id": "brncre"
       },
       {
@@ -44322,6 +44268,9 @@
       },
       {
         "id": "buffle"
+      },
+      {
+        "id": "buwtea"
       },
       {
         "id": "cacgoo1"
@@ -44522,10 +44471,16 @@
         "id": "mutswa"
       },
       {
+        "id": "norbob"
+      },
+      {
         "id": "norcar"
       },
       {
         "id": "norfli"
+      },
+      {
+        "id": "norgos"
       },
       {
         "id": "norhar2"
@@ -44621,9 +44576,6 @@
         "id": "rosgoo"
       },
       {
-        "id": "rthhum"
-      },
-      {
         "id": "ruckin"
       },
       {
@@ -44664,6 +44616,9 @@
       },
       {
         "id": "sprgro"
+      },
+      {
+        "id": "sumtan"
       },
       {
         "id": "sursco"
@@ -44721,6 +44676,9 @@
       },
       {
         "id": "x00425"
+      },
+      {
+        "id": "x00655"
       },
       {
         "id": "y00475"
@@ -44842,9 +44800,6 @@
         "id": "comgol"
       },
       {
-        "id": "comgra"
-      },
-      {
         "id": "comloo"
       },
       {
@@ -44911,6 +44866,9 @@
         "id": "grhowl"
       },
       {
+        "id": "grtgra"
+      },
+      {
         "id": "grycat"
       },
       {
@@ -44924,9 +44882,6 @@
       },
       {
         "id": "haiwoo"
-      },
-      {
-        "id": "harspa"
       },
       {
         "id": "hoomer"
@@ -44957,9 +44912,6 @@
       },
       {
         "id": "lessca"
-      },
-      {
-        "id": "lewwoo"
       },
       {
         "id": "mallar3"
@@ -45067,9 +45019,6 @@
         "id": "rudduc"
       },
       {
-        "id": "rufgro"
-      },
-      {
         "id": "rusbla"
       },
       {
@@ -45098,6 +45047,9 @@
       },
       {
         "id": "stejay"
+      },
+      {
+        "id": "sursco"
       },
       {
         "id": "towsol"
