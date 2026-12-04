@@ -1,5 +1,6 @@
 import { whenActivityReady } from "./core/activity.js";
 import { getAnalyticsToken, initAnalytics } from "./core/analytics.js";
+import { initBoardSync } from "./core/boardSync.js";
 import { STORAGE_KEYS } from "./core/constants.js";
 import { qsa } from "./core/dom.js";
 import { ensureBirdDirector } from "./ui/birdDirector.js";
@@ -123,6 +124,7 @@ export const getLastPlayedMode = () =>
 
 export async function initPage() {
   await whenActivityReady();
+  initBoardSync();
   initJellyButtons();
   ensureBirdDirector();
   initAnalytics({

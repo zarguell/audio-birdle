@@ -26,6 +26,12 @@ let activityContext = null;
 let boardMessageId = null;
 /** @type {Promise<unknown> | null} */
 let boardSessionPromise = null;
+/** The date/mode/region the in-flight session belongs to. */
+let boardSessionKey = null;
+
+function boardKey({ date, mode, region } = {}) {
+  return `${date ?? ""}|${mode ?? ""}|${region ?? ""}`;
+}
 /** @type {string | null} */
 let boardError = null;
 /** Platform facts for a failed launch. A phone cannot open a console, so the
@@ -399,7 +405,7 @@ export function buildResultBody(game, { guildId, channelId } = {}) {
   };
 }
 
-function postJson(url, body, accessToken) {
+function postJson(url, body, accessToken, { keepalive = false } = {}) {
   const fetchImpl = globalThis.fetch;
   if (typeof fetchImpl !== "function") {
     throw new Error("fetch is unavailable");
@@ -411,6 +417,7 @@ function postJson(url, body, accessToken) {
       Authorization: `Bearer ${accessToken}`,
     },
     body: JSON.stringify(body),
+    keepalive,
   });
 }
 
@@ -424,13 +431,26 @@ function postJson(url, body, accessToken) {
  * instead of reading a still-empty `boardMessageId` and returning null.
  */
 export function startBoardSession({ date, mode, region } = {}) {
-  if (boardSessionPromise === null) {
+  const key = boardKey({ date, mode, region });
+  if (boardSessionPromise === null || boardSessionKey !== key) {
+    boardSessionKey = key;
+    boardMessageId = null;
     // A failed attempt must not be memoized: one flaky request would disable
     // board posting for the rest of the page's life.
     boardSessionPromise = beginBoardSession({ date, mode, region }).then(
       (payload) => {
         if (!payload) {
-          boardSessionPromise = null;
+          if (boardSessionKey === key) {
+            boardSessionPromise = null;
+          }
+          return payload;
+        }
+        if (
+          boardSessionKey === key &&
+          typeof payload.messageId === "string" &&
+          payload.messageId
+        ) {
+          boardMessageId = payload.messageId;
         }
         return payload;
       },
@@ -486,7 +506,6 @@ async function openBoardSession(context, { date, mode, region }) {
     }
     const payload = await response.json();
     if (typeof payload?.messageId === "string" && payload.messageId) {
-      boardMessageId = payload.messageId;
       boardError = null;
     } else {
       boardError = "no_board";
@@ -503,10 +522,20 @@ async function openBoardSession(context, { date, mode, region }) {
  * Post the finished daily result to the board opened by `startBoardSession`.
  * A no-op on the web or when no board message exists for this page; never
  * throws. Only the grid inputs are sent: no text input, no bird ids.
+ *
+ * `messageId` lets a reconciliation caller post to the board its own session
+ * created, instead of whichever session happens to be current. `keepalive`
+ * keeps the request alive when the Activity is closing.
  */
-export async function postBoardResult(game) {
-  if (boardSessionPromise !== null) {
-    await boardSessionPromise;
+export async function postBoardResult(
+  game,
+  { messageId = null, keepalive = false } = {},
+) {
+  let targetMessageId = messageId;
+  if (targetMessageId === null && boardSessionPromise !== null) {
+    const session = await boardSessionPromise;
+    targetMessageId =
+      typeof session?.messageId === "string" ? session.messageId : boardMessageId;
   }
 
   const context = await settleActivityContext();
@@ -514,7 +543,7 @@ export async function postBoardResult(game) {
     boardError = boardError ?? "no_channel";
     return null;
   }
-  if (!boardMessageId) {
+  if (!targetMessageId) {
     boardError = boardError ?? "no_board";
     return null;
   }
@@ -527,6 +556,7 @@ export async function postBoardResult(game) {
         channelId: context.channelId,
       }),
       context.accessToken,
+      { keepalive },
     );
     if (!response || response.ok === false) {
       throw new Error(`Result request failed with status ${response?.status ?? "unknown"}`);

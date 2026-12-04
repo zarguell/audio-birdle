@@ -236,7 +236,9 @@ A successful first launch produces, in `wrangler tail`:
 1. `POST /api/interactions` → 200 (PING) or the `/audiobirdle` command.
 2. Activity loads, `POST /api/token` → 200.
 3. `POST /api/session` → 200, then a public "`<name>` is playing" message.
-4. On completion, `POST /api/result` → 200 and the board message is edited.
+4. On completion, `POST /api/result` → 200 and the board message is edited. A
+   failed or interrupted post stays local (`boardResultSent: false`) and is
+   replayed on the next launch, reconnect, visibility change, or page hide.
 
 D1 check: `players` and `boards` gain one row per player/day.
 

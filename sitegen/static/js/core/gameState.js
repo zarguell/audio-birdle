@@ -125,6 +125,7 @@ const normalizeGame = (key, raw) => {
       ? GAME_CONFIG.HARD_MODE_MAX_GUESSES
       : GAME_CONFIG.MAX_GUESSES),
     statsApplied: Boolean(raw.statsApplied) || completed,
+    boardResultSent: Boolean(raw.boardResultSent),
   };
   if (typeof raw.startTime === "string") {
     game.startTime = raw.startTime;
@@ -164,6 +165,7 @@ export const createInitialGame = (region, date, mode) => ({
       ? GAME_CONFIG.HARD_MODE_MAX_GUESSES
       : GAME_CONFIG.MAX_GUESSES,
   statsApplied: false,
+  boardResultSent: false,
 });
 
 export const gameKey = (region, date, mode) => `${region}-${date}-${mode}`;
@@ -398,4 +400,3 @@ export const resetAll = () => {
   };
   persistState();
 };
-

@@ -175,7 +175,8 @@ Zustand format so existing players keep their games and stats:
         completed: true,
         won: true,
         maxGuesses: 4,
-        statsApplied: true
+        statsApplied: true,
+        boardResultSent: true
       }
     },
     stats: {
@@ -193,6 +194,10 @@ Zustand format so existing players keep their games and stats:
 
 - `statsApplied` prevents resetting a completed daily game and replaying it
   from double-counting stats.
+- `boardResultSent` marks a completed daily whose Discord board update the
+  Worker acknowledged. The completed game is the outbox: unsent results are
+  retried on Activity launch, reconnect, visibility change, and page hide
+  (`keepalive`). `/api/result` upserts, so a replay is safe.
 - Legacy keys are migrated: `audio-birdle-game-state` (v0 single game /
   v1 multi-game), `audio-birdle-normal-game`, and `audio-birdle-hard-mode`.
 - Region and last-mode keys remain `audio-birdle-region`,

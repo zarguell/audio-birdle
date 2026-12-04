@@ -131,3 +131,50 @@ test("former zustand stores migrate their games and stats", async () => {
   assert.equal(legacy.getStats().totalGamesPlayed, 1);
   assert.equal(storage.getItem("audio-birdle-normal-game"), null);
 });
+
+test("the board acknowledgement flag survives a reload", async () => {
+  storage.clear();
+  storage.setItem(
+    "audio-birdle-game",
+    JSON.stringify({
+      version: 2,
+      state: {
+        dailyGames: {
+          "us-2026-11-24-normal": {
+            region: "us",
+            date: "2026-11-24",
+            mode: "normal",
+            guesses: [{ birdId: "amerob", correct: true, timestamp: 1 }],
+            completed: true,
+            won: true,
+            maxGuesses: 4,
+            statsApplied: true,
+            boardResultSent: true,
+          },
+        },
+        stats: {
+          totalGamesPlayed: 1,
+          totalGamesWon: 1,
+          currentStreak: 1,
+          maxStreak: 1,
+          regionStats: {
+            us: {
+              gamesPlayed: 1,
+              gamesWon: 1,
+              totalGuesses: 1,
+              averageGuesses: 1,
+            },
+          },
+        },
+      },
+    }),
+  );
+
+  const fresh = await import(
+    "../../sitegen/static/js/core/gameState.js?board-result-sent"
+  );
+  assert.equal(
+    fresh.getDailyGame("us-2026-11-24-normal").boardResultSent,
+    true,
+  );
+});

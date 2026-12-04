@@ -7,10 +7,10 @@ import { GAME_CONFIG } from "../core/constants.js";
 import {
   getActivityDiagnostics,
   getBoardError,
-  postBoardResult,
   startBoardSession,
 } from "../core/activity.js";
 import { generateAnswerOptions } from "../core/answers.js";
+import { syncBoardResult } from "../core/boardSync.js";
 import { compareTaxonomy } from "../core/taxonomy.js";
 import { loadRegionBirds, loadRegions } from "../core/data.js";
 import { getTodaysBird } from "../core/daily.js";
@@ -65,7 +65,7 @@ const reportBoardFailure = async (result) => {
   const message =
     reason === "no_channel"
       ? "Could not post your result to Discord: this launch has no server channel. Reopen the Activity from the channel."
-      : "Could not post your result to Discord. Your game is saved here; try reopening the Activity.";
+      : "Could not post your result to Discord yet. It is saved on this device and will retry when the Activity reconnects.";
   notify(detail ? `${message} (${reason}: ${detail})` : `${message} (${reason})`, {
     type: "error",
     duration: 8000,
@@ -185,7 +185,7 @@ const startDaily = async (region, regionBirds) => {
       });
       game = getDailyGame(key);
       if (game?.completed) {
-        reportBoardFailure(postBoardResult(game));
+        reportBoardFailure(syncBoardResult(game));
       }
       render();
     },
@@ -202,7 +202,7 @@ const startDaily = async (region, regionBirds) => {
       });
       game = getDailyGame(key);
       if (game?.completed) {
-        reportBoardFailure(postBoardResult(game));
+        reportBoardFailure(syncBoardResult(game));
       }
       render();
     },
