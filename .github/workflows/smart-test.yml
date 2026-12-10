@@ -24,7 +24,7 @@ jobs:
       data-changed: ${{ steps.filter.outputs.data }}
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
@@ -111,7 +111,7 @@ jobs:
     if: needs.detect-changes.outputs.js-changed == 'true' || needs.detect-changes.outputs.python-changed == 'true' || needs.detect-changes.outputs.templates-changed == 'true'
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
@@ -173,7 +173,7 @@ jobs:
     if: needs.detect-changes.outputs.python-changed == 'true' || needs.detect-changes.outputs.site-changed == 'true' || needs.detect-changes.outputs.data-changed == 'true'
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
@@ -209,7 +209,7 @@ jobs:
     if: needs.detect-changes.outputs.js-changed == 'true'
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
@@ -245,7 +245,7 @@ jobs:
     if: needs.detect-changes.outputs.site-changed == 'true' || needs.detect-changes.outputs.data-changed == 'true' || needs.detect-changes.outputs.commit-type == 'feature' || needs.detect-changes.outputs.commit-type == 'fix' || needs.detect-changes.outputs.commit-type == 'dependency' || needs.detect-changes.outputs.commit-type == 'other'
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
@@ -295,7 +295,7 @@ jobs:
     if: needs.detect-changes.outputs.site-changed == 'true' || needs.detect-changes.outputs.js-changed == 'true' || needs.detect-changes.outputs.templates-changed == 'true' || needs.detect-changes.outputs.commit-type == 'feature' || needs.detect-changes.outputs.commit-type == 'fix' || needs.detect-changes.outputs.commit-type == 'daily'
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
@@ -338,7 +338,7 @@ jobs:
     if: needs.detect-changes.outputs.commit-type == 'dependency'
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
@@ -388,7 +388,7 @@ jobs:
     if: needs.detect-changes.outputs.commit-type == 'daily'
     steps:
       - name: Harden the runner (block egress)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: block
           allowed-endpoints: >
