@@ -5,7 +5,7 @@ Jinja2==3.1.6
 MarkupSafe==3.0.4
 
 # Tests and linting
-djlint==1.54.4
+djlint==1.54.5
 playwright==1.65.3
 pylint==4.1.5
 pre-commit==4.7.0
