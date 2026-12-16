@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-08-16",
-    "region": "us",
-    "answerHash": "a9e892c7",
-    "id": "lcspet",
-    "subregion": "Oregon"
-  },
-  {
-    "date": "2026-08-16",
-    "region": "us-lower48",
-    "answerHash": "a8b35062",
-    "id": "plsvir",
-    "subregion": "South Dakota"
-  },
-  {
     "date": "2026-08-17",
     "region": "us",
     "answerHash": "446665f0",
@@ -5030,6 +5016,139 @@
     "region": "za",
     "answerHash": "e3253622",
     "id": "grscuc1",
+    "subregion": "South Africa"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "ar",
+    "answerHash": "9f534f42",
+    "id": "rivwar1",
+    "subregion": "Argentina"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "au",
+    "answerHash": "f7ebf79c",
+    "id": "truman1",
+    "subregion": "Australia"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "ca",
+    "answerHash": "515324e6",
+    "id": "eargre",
+    "subregion": "Canada"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "cr",
+    "answerHash": "114ef0c1",
+    "id": "ltsfly1",
+    "subregion": "Costa Rica"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "de",
+    "answerHash": "fd8b01ab",
+    "id": "rengre",
+    "subregion": "Germany"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "es",
+    "answerHash": "27d4ee84",
+    "id": "bripet",
+    "subregion": "Spain"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "fr",
+    "answerHash": "fefa606b",
+    "id": "bkhgul",
+    "subregion": "France"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "gb",
+    "answerHash": "6c6524a5",
+    "id": "carcro1",
+    "subregion": "Wales"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "ie",
+    "answerHash": "c902cd01",
+    "id": "norsho",
+    "subregion": "Ireland"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "it",
+    "answerHash": "d39220b1",
+    "id": "hoocro1",
+    "subregion": "Italy"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "jp",
+    "answerHash": "c966d5c5",
+    "id": "scathr2",
+    "subregion": "Japan"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "mx",
+    "answerHash": "9c8b2c60",
+    "id": "yeejun",
+    "subregion": "Mexico"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "nl",
+    "answerHash": "919ca29b",
+    "id": "grcgre1",
+    "subregion": "Netherlands"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "nz",
+    "answerHash": "4ef7e0fd",
+    "id": "motpet",
+    "subregion": "New Zealand"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "pt",
+    "answerHash": "92351d8b",
+    "id": "medgul1",
+    "subregion": "Portugal"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "th",
+    "answerHash": "fdeb2d89",
+    "id": "comred1",
+    "subregion": "Thailand"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "us",
+    "answerHash": "bfe7c82a",
+    "id": "amekes",
+    "subregion": "Vermont"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "us-lower48",
+    "answerHash": "f7fdef83",
+    "id": "grhowl",
+    "subregion": "Wyoming"
+  },
+  {
+    "date": "2026-12-22",
+    "region": "za",
+    "answerHash": "6087c3f6",
+    "id": "fatgra1",
     "subregion": "South Africa"
   }
 ]
