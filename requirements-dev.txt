@@ -6,6 +6,6 @@ MarkupSafe==3.0.4
 
 # Tests and linting
 djlint==1.54.8
-playwright==1.65.3
+playwright==1.66.0
 pylint==4.2.0
 pre-commit==4.7.0
