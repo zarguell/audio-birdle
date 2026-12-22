@@ -1,12 +1,6 @@
 {
   "us": [
     {
-      "date": "2026-08-24",
-      "id": "norsho",
-      "name": "Northern Shoveler",
-      "subregion": "Maryland"
-    },
-    {
       "date": "2026-08-25",
       "id": "treswa",
       "name": "Tree Swallow",
@@ -761,15 +755,15 @@
       "id": "blujay",
       "name": "Blue Jay",
       "subregion": "Pennsylvania"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "bkcchi",
+      "name": "Black-capped Chickadee",
+      "subregion": "Rhode Island"
     }
   ],
   "us-lower48": [
-    {
-      "date": "2026-08-24",
-      "id": "bnhcow",
-      "name": "Brown-headed Cowbird",
-      "subregion": "Massachusetts"
-    },
     {
       "date": "2026-08-25",
       "id": "pinwar",
@@ -1525,6 +1519,12 @@
       "id": "comgra",
       "name": "Common Grackle",
       "subregion": "Michigan"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "moudov",
+      "name": "Mourning Dove",
+      "subregion": "New Hampshire"
     }
   ],
   "gb": [
@@ -1737,6 +1737,12 @@
       "id": "eugwoo2",
       "name": "Eurasian Green Woodpecker",
       "subregion": "Scotland"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "coatit2",
+      "name": "Coal Tit",
+      "subregion": "England"
     }
   ],
   "ca": [
@@ -1948,6 +1954,12 @@
       "date": "2026-12-28",
       "id": "daejun",
       "name": "Dark-eyed Junco",
+      "subregion": "Canada"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "glagul",
+      "name": "Glaucous Gull",
       "subregion": "Canada"
     }
   ],
@@ -2161,6 +2173,12 @@
       "id": "scrubt2",
       "name": "Scrubtit",
       "subregion": "Australia"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "varfai1",
+      "name": "Purple-backed Fairywren",
+      "subregion": "Australia"
     }
   ],
   "ie": [
@@ -2373,6 +2391,12 @@
       "id": "redkno",
       "name": "Red Knot",
       "subregion": "Ireland"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "brant",
+      "name": "Brant",
+      "subregion": "Ireland"
     }
   ],
   "za": [
@@ -2578,6 +2602,12 @@
       "date": "2026-12-28",
       "id": "batapa2",
       "name": "Bar-throated Apalis",
+      "subregion": "South Africa"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "helgui",
+      "name": "Helmeted Guineafowl",
       "subregion": "South Africa"
     }
   ],
@@ -2785,6 +2815,12 @@
       "id": "blsspa1",
       "name": "Black-striped Sparrow",
       "subregion": "Costa Rica"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "grepot1",
+      "name": "Great Potoo",
+      "subregion": "Costa Rica"
     }
   ],
   "fr": [
@@ -2990,6 +3026,12 @@
       "date": "2026-12-28",
       "id": "eurspo1",
       "name": "Eurasian Spoonbill",
+      "subregion": "France"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "rorpar",
+      "name": "Rose-ringed Parakeet",
       "subregion": "France"
     }
   ],
@@ -3197,6 +3239,12 @@
       "id": "whbwoo1",
       "name": "White-backed Woodpecker",
       "subregion": "Japan"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "whcsta1",
+      "name": "White-cheeked Starling",
+      "subregion": "Japan"
     }
   ],
   "nz": [
@@ -3402,6 +3450,12 @@
       "date": "2026-12-28",
       "id": "blfter1",
       "name": "Black-fronted Tern",
+      "subregion": "New Zealand"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "yellow2",
+      "name": "Yellowhammer",
       "subregion": "New Zealand"
     }
   ],
@@ -3609,6 +3663,12 @@
       "id": "skylar",
       "name": "Eurasian Skylark",
       "subregion": "Germany"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "comsni",
+      "name": "Common Snipe",
+      "subregion": "Germany"
     }
   ],
   "es": [
@@ -3814,6 +3874,12 @@
       "date": "2026-12-28",
       "id": "eurbul",
       "name": "Eurasian Bullfinch",
+      "subregion": "Spain"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "azwmag3",
+      "name": "Iberian Magpie",
       "subregion": "Spain"
     }
   ],
@@ -4021,6 +4087,12 @@
       "id": "misthr1",
       "name": "Mistle Thrush",
       "subregion": "Italy"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "comcha",
+      "name": "Common Chaffinch",
+      "subregion": "Italy"
     }
   ],
   "nl": [
@@ -4226,6 +4298,12 @@
       "date": "2026-12-28",
       "id": "meapip1",
       "name": "Meadow Pipit",
+      "subregion": "Netherlands"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "bkbplo",
+      "name": "Black-bellied Plover",
       "subregion": "Netherlands"
     }
   ],
@@ -4433,6 +4511,12 @@
       "id": "mewgul",
       "name": "Common Gull",
       "subregion": "Portugal"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "eurwry",
+      "name": "Eurasian Wryneck",
+      "subregion": "Portugal"
     }
   ],
   "mx": [
@@ -4638,6 +4722,12 @@
       "date": "2026-12-28",
       "id": "leagre",
       "name": "Least Grebe",
+      "subregion": "Mexico"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "ocetur1",
+      "name": "Ocellated Turkey",
       "subregion": "Mexico"
     }
   ],
@@ -4845,6 +4935,12 @@
       "id": "whtcac2",
       "name": "White-throated Cacholote",
       "subregion": "Argentina"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "plaher1",
+      "name": "Planalto Hermit",
+      "subregion": "Argentina"
     }
   ],
   "th": [
@@ -5050,6 +5146,12 @@
       "date": "2026-12-28",
       "id": "indrol3",
       "name": "Indochinese Roller",
+      "subregion": "Thailand"
+    },
+    {
+      "date": "2026-12-29",
+      "id": "brnshr",
+      "name": "Brown Shrike",
       "subregion": "Thailand"
     }
   ]
