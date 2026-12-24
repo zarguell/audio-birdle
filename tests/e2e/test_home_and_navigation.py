@@ -64,6 +64,9 @@ def test_choosing_a_region_opens_the_mode_selector(page, base_url, console_error
     page.goto(f"{base_url}/regions/", wait_until="networkidle")
     page.locator('.region-option[data-region-link="us"]').click()
     page.wait_for_url(re.compile(r"/play/\?region=us$"))
+    page.wait_for_function(
+        "() => document.querySelector('[data-region-label]')?.textContent.trim() !== 'Loading region…'"
+    )
 
     assert page.locator("[data-region-label]").first.inner_text() == "United States"
     assert page.locator("[data-mode-card]").count() == 3
