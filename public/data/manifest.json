@@ -91,19 +91,19 @@
       "sha256": "7cab2ea4064e762f8e67130511321ba0cd9db2b23cfcb2aea2574ce4d842d920"
     },
     "daily-subregion-birds.json": {
-      "bytes": 618192,
+      "bytes": 617714,
       "path": "/data/daily-subregion-birds.json",
-      "sha256": "911884bd9a9beabc7e555511447392d60c1b62458bc350eaa5fa5e4a2a84515e"
+      "sha256": "f2acfc60e0bd8ca95c25e30785f530d3eda2d2a3822342929c2f10ca1a998e30"
     },
     "daily.json": {
-      "bytes": 119723,
+      "bytes": 121990,
       "path": "/data/daily.json",
-      "sha256": "444b5be511fde4c2e383ef72f6620a86bf37812ed3e8f7ddaf406d889b19a28a"
+      "sha256": "407fd4f392beda8ae0702478f05b4e4ca6b71deb24be07b42a82078b94502afc"
     },
     "history.json": {
-      "bytes": 113343,
+      "bytes": 115525,
       "path": "/data/history.json",
-      "sha256": "a134140a293b37c20331b502b5a063b8a91ff2e4881c2701261423b55129febe"
+      "sha256": "5d9cf5ae05cd13db6f925e34d021303de838b91470e86ece72b7a1419fa35f45"
     },
     "regions.json": {
       "bytes": 2433,
@@ -111,6 +111,6 @@
       "sha256": "9eb843f6c85bbe389e4d21382de43fd473a898454023dc5fe031b39bbeeb7879"
     }
   },
-  "generatedAt": "2026-12-24T12:01:04Z",
+  "generatedAt": "2026-12-25T11:53:00Z",
   "schemaVersion": 1
 }

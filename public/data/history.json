@@ -1,12 +1,6 @@
 {
   "us": [
     {
-      "date": "2026-08-27",
-      "id": "robgro",
-      "name": "Rose-breasted Grosbeak",
-      "subregion": "Florida"
-    },
-    {
       "date": "2026-08-28",
       "id": "wessan",
       "name": "Western Sandpiper",
@@ -761,15 +755,15 @@
       "id": "vesspa",
       "name": "Vesper Sparrow",
       "subregion": "Connecticut"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "houwre",
+      "name": "Northern House Wren",
+      "subregion": "Mississippi"
     }
   ],
   "us-lower48": [
-    {
-      "date": "2026-08-27",
-      "id": "redkno",
-      "name": "Red Knot",
-      "subregion": "Ohio"
-    },
     {
       "date": "2026-08-28",
       "id": "amegfi",
@@ -1525,6 +1519,12 @@
       "id": "purfin",
       "name": "Purple Finch",
       "subregion": "Minnesota"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "oliwar",
+      "name": "Olive Warbler",
+      "subregion": "Arizona"
     }
   ],
   "gb": [
@@ -1754,6 +1754,12 @@
       "date": "2026-12-31",
       "id": "norful",
       "name": "Northern Fulmar",
+      "subregion": "Wales"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "winwre4",
+      "name": "Eurasian Wren",
       "subregion": "Wales"
     }
   ],
@@ -1985,6 +1991,12 @@
       "id": "gadwal",
       "name": "Gadwall",
       "subregion": "Canada"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "baleag",
+      "name": "Bald Eagle",
+      "subregion": "Canada"
     }
   ],
   "au": [
@@ -2214,6 +2226,12 @@
       "date": "2026-12-31",
       "id": "lewkit1",
       "name": "Letter-winged Kite",
+      "subregion": "Australia"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "auspip2",
+      "name": "Australian Pipit",
       "subregion": "Australia"
     }
   ],
@@ -2445,6 +2463,12 @@
       "id": "litegr",
       "name": "Little Egret",
       "subregion": "Ireland"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "lottit1",
+      "name": "Long-tailed Tit",
+      "subregion": "Ireland"
     }
   ],
   "za": [
@@ -2668,6 +2692,12 @@
       "date": "2026-12-31",
       "id": "capsho1",
       "name": "Cape Shoveler",
+      "subregion": "South Africa"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "gursug1",
+      "name": "Gurney's Sugarbird",
       "subregion": "South Africa"
     }
   ],
@@ -2893,6 +2923,12 @@
       "id": "spceup1",
       "name": "Spot-crowned Euphonia",
       "subregion": "Costa Rica"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "spobar1",
+      "name": "Spotted Barbtail",
+      "subregion": "Costa Rica"
     }
   ],
   "fr": [
@@ -3116,6 +3152,12 @@
       "date": "2026-12-31",
       "id": "rudshe",
       "name": "Ruddy Shelduck",
+      "subregion": "France"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "grebit1",
+      "name": "Eurasian Bittern",
       "subregion": "France"
     }
   ],
@@ -3341,6 +3383,12 @@
       "id": "litegr",
       "name": "Little Egret",
       "subregion": "Japan"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "ryurob3",
+      "name": "Okinawa Robin",
+      "subregion": "Japan"
     }
   ],
   "nz": [
@@ -3564,6 +3612,12 @@
       "date": "2026-12-31",
       "id": "houspa",
       "name": "House Sparrow",
+      "subregion": "New Zealand"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "takahe3",
+      "name": "South Island Takahe",
       "subregion": "New Zealand"
     }
   ],
@@ -3789,6 +3843,12 @@
       "id": "rocpip1",
       "name": "Rock Pipit",
       "subregion": "Germany"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "eurwoo",
+      "name": "Eurasian Woodcock",
+      "subregion": "Germany"
     }
   ],
   "es": [
@@ -4012,6 +4072,12 @@
       "date": "2026-12-31",
       "id": "goldcr1",
       "name": "Goldcrest",
+      "subregion": "Spain"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "spewar2",
+      "name": "Spectacled Warbler",
       "subregion": "Spain"
     }
   ],
@@ -4237,6 +4303,12 @@
       "id": "eurser1",
       "name": "European Serin",
       "subregion": "Italy"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "blkswa",
+      "name": "Black Swan",
+      "subregion": "Italy"
     }
   ],
   "nl": [
@@ -4460,6 +4532,12 @@
       "date": "2026-12-31",
       "id": "comred1",
       "name": "Common Redshank",
+      "subregion": "Netherlands"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "rebmer",
+      "name": "Red-breasted Merganser",
       "subregion": "Netherlands"
     }
   ],
@@ -4685,6 +4763,12 @@
       "id": "skylar",
       "name": "Eurasian Skylark",
       "subregion": "Portugal"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "eueowl1",
+      "name": "Eurasian Eagle-Owl",
+      "subregion": "Portugal"
     }
   ],
   "mx": [
@@ -4908,6 +4992,12 @@
       "date": "2026-12-31",
       "id": "bulori",
       "name": "Bullock's Oriole",
+      "subregion": "Mexico"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "ocethr1",
+      "name": "Ocellated Thrasher",
       "subregion": "Mexico"
     }
   ],
@@ -5133,6 +5223,12 @@
       "id": "stttyr1",
       "name": "Strange-tailed Tyrant",
       "subregion": "Argentina"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "oliwoo1",
+      "name": "Olivaceous Woodcreeper",
+      "subregion": "Argentina"
     }
   ],
   "th": [
@@ -5356,6 +5452,12 @@
       "date": "2026-12-31",
       "id": "spebar1",
       "name": "Spectacled Barwing",
+      "subregion": "Thailand"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "sibrub",
+      "name": "Siberian Rubythroat",
       "subregion": "Thailand"
     }
   ]
