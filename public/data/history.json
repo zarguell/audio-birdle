@@ -1,12 +1,6 @@
 {
   "us": [
     {
-      "date": "2026-09-03",
-      "id": "saffin",
-      "name": "Saffron Finch",
-      "subregion": "Hawaii"
-    },
-    {
       "date": "2026-09-04",
       "id": "gycthr",
       "name": "Gray-cheeked Thrush",
@@ -761,15 +755,15 @@
       "id": "chispa",
       "name": "Chipping Sparrow",
       "subregion": "District of Columbia"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "dunlin",
+      "name": "Dunlin",
+      "subregion": "Alaska"
     }
   ],
   "us-lower48": [
-    {
-      "date": "2026-09-03",
-      "id": "amewig",
-      "name": "American Wigeon",
-      "subregion": "New Hampshire"
-    },
     {
       "date": "2026-09-04",
       "id": "magwar",
@@ -1525,6 +1519,12 @@
       "id": "palwar",
       "name": "Palm Warbler",
       "subregion": "Pennsylvania"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "brnthr",
+      "name": "Brown Thrasher",
+      "subregion": "Ohio"
     }
   ],
   "gb": [
@@ -1797,6 +1797,12 @@
       "id": "norhar1",
       "name": "Hen Harrier",
       "subregion": "Wales"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "eurbla",
+      "name": "Eurasian Blackbird",
+      "subregion": "Northern Ireland"
     }
   ],
   "ca": [
@@ -2068,6 +2074,12 @@
       "date": "2027-01-07",
       "id": "towwar",
       "name": "Townsend's Warbler",
+      "subregion": "Canada"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "grhowl",
+      "name": "Great Horned Owl",
       "subregion": "Canada"
     }
   ],
@@ -2341,6 +2353,12 @@
       "id": "frnmon1",
       "name": "Frill-necked Monarch",
       "subregion": "Australia"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "bruwat1",
+      "name": "Little Wattlebird",
+      "subregion": "Australia"
     }
   ],
   "ie": [
@@ -2613,6 +2631,12 @@
       "id": "bklkit",
       "name": "Black-legged Kittiwake",
       "subregion": "Ireland"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "eurwig",
+      "name": "Eurasian Wigeon",
+      "subregion": "Ireland"
     }
   ],
   "za": [
@@ -2878,6 +2902,12 @@
       "date": "2027-01-07",
       "id": "abhori1",
       "name": "African Black-headed Oriole",
+      "subregion": "South Africa"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "afpkin1",
+      "name": "African Pygmy Kingfisher",
       "subregion": "South Africa"
     }
   ],
@@ -3145,6 +3175,12 @@
       "id": "olsfly",
       "name": "Olive-sided Flycatcher",
       "subregion": "Costa Rica"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "rusant1",
+      "name": "Russet Antshrike",
+      "subregion": "Costa Rica"
     }
   ],
   "fr": [
@@ -3410,6 +3446,12 @@
       "date": "2027-01-07",
       "id": "comred1",
       "name": "Common Redshank",
+      "subregion": "France"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "combuz1",
+      "name": "Common Buzzard",
       "subregion": "France"
     }
   ],
@@ -3677,6 +3719,12 @@
       "id": "lotros1",
       "name": "Long-tailed Rosefinch",
       "subregion": "Japan"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "tunswa",
+      "name": "Tundra Swan",
+      "subregion": "Japan"
     }
   ],
   "nz": [
@@ -3942,6 +3990,12 @@
       "date": "2027-01-07",
       "id": "spocra2",
       "name": "Spotless Crake",
+      "subregion": "New Zealand"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "saddle3",
+      "name": "South Island Saddleback",
       "subregion": "New Zealand"
     }
   ],
@@ -4209,6 +4263,12 @@
       "id": "tawowl1",
       "name": "Tawny Owl",
       "subregion": "Germany"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "comshe",
+      "name": "Common Shelduck",
+      "subregion": "Germany"
     }
   ],
   "es": [
@@ -4474,6 +4534,12 @@
       "date": "2027-01-07",
       "id": "cursan",
       "name": "Curlew Sandpiper",
+      "subregion": "Spain"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "lammer1",
+      "name": "Bearded Vulture",
       "subregion": "Spain"
     }
   ],
@@ -4741,6 +4807,12 @@
       "id": "fieldf",
       "name": "Fieldfare",
       "subregion": "Italy"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "grypar",
+      "name": "Gray Partridge",
+      "subregion": "Italy"
     }
   ],
   "nl": [
@@ -5006,6 +5078,12 @@
       "date": "2027-01-07",
       "id": "spored",
       "name": "Spotted Redshank",
+      "subregion": "Netherlands"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "tawowl1",
+      "name": "Tawny Owl",
       "subregion": "Netherlands"
     }
   ],
@@ -5273,6 +5351,12 @@
       "id": "meapip1",
       "name": "Meadow Pipit",
       "subregion": "Portugal"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "stonec4",
+      "name": "European Stonechat",
+      "subregion": "Portugal"
     }
   ],
   "mx": [
@@ -5538,6 +5622,12 @@
       "date": "2027-01-07",
       "id": "bucmot2",
       "name": "Lesson's Motmot",
+      "subregion": "Mexico"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "sancra",
+      "name": "Sandhill Crane",
       "subregion": "Mexico"
     }
   ],
@@ -5805,6 +5895,12 @@
       "id": "stttyr2",
       "name": "Streamer-tailed Tyrant",
       "subregion": "Argentina"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "rucant1",
+      "name": "Rufous-capped Antshrike",
+      "subregion": "Argentina"
     }
   ],
   "th": [
@@ -6070,6 +6166,12 @@
       "date": "2027-01-07",
       "id": "crseag1",
       "name": "Crested Serpent-Eagle",
+      "subregion": "Thailand"
+    },
+    {
+      "date": "2027-01-08",
+      "id": "witswa1",
+      "name": "Wire-tailed Swallow",
       "subregion": "Thailand"
     }
   ]
